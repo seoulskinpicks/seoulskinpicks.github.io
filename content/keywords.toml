@@ -502,3 +502,63 @@ id = "pga"
 name = "PGA"
 area = "skin"
 keywords = ["폴리글루탐산", "폴리글루탐산 세럼", "폴리글루탐산 앰플", "PGA 세럼"]
+
+[[term]]
+id = "white-truffle"
+name = "White truffle"
+area = "skin"
+keywords = ["트러플 미스트", "트러플 세럼", "화이트 트러플 스프레이 세럼", "트러플 크림", "트러플 앰플"]
+
+[[term]]
+id = "astaxanthin"
+name = "Astaxanthin"
+area = "skin"
+keywords = ["아스타잔틴 크림", "아스타잔틴 세럼", "아스타잔틴 앰플", "아스타잔틴 캡슐크림"]
+
+[[term]]
+id = "sea-grape"
+name = "Sea grape"
+area = "skin"
+keywords = ["바다포도 앰플", "바다포도 세럼", "바다포도 토너", "바다포도 크림", "바다포도 모공앰플"]
+
+[[term]]
+id = "jobs-tears"
+name = "Job's tears"
+area = "skin"
+keywords = ["율무 팩", "율무 토너", "율무 패드", "율무 마스크팩", "율무 크림"]
+
+[[term]]
+id = "turmeric"
+name = "Turmeric"
+area = "skin"
+keywords = ["강황 세럼", "강황 토너", "강황 크림", "커큐민 세럼", "강황 앰플"]
+
+[[term]]
+id = "jojoba"
+name = "Jojoba"
+area = "skin"
+keywords = ["호호바 클렌저", "호호바 오일", "호호바 크림", "호호바 클렌징폼"]
+
+[[term]]
+id = "chamomile"
+name = "Chamomile"
+area = "skin"
+keywords = ["캐모마일 토너", "카모마일 토너", "캐모마일 크림", "캐모마일 세럼"]
+
+[[term]]
+id = "hair-vinegar"
+name = "Hair vinegar"
+area = "hair"
+keywords = ["헤어식초", "약산성 헤어식초", "두피 헤어식초", "사과식초 헤어식초"]
+
+[[term]]
+id = "milk-thistle"
+name = "Milk thistle"
+area = "hair"
+keywords = ["밀크씨슬 샴푸", "밀크씨슬 두피 샴푸", "밀크씨슬 탈모 샴푸", "밀크씨슬 두피 앰플"]
+
+[[term]]
+id = "hair-ceramide"
+name = "Hair ceramides"
+area = "hair"
+keywords = ["세라마이드 샴푸", "세라마이드 트리트먼트", "세라마이드 헤어 에센스", "손상모 세라마이드"]

@@ -191,6 +191,57 @@ tips = [
 ]
 
 [[routine]]
+id = "dry-flaky"
+area = "skin"
+concern = "Very dry, flaky winter skin"
+title = "The winter-barrier routine"
+hook = "Flaky in winter? Feed the barrier, not the flakes"
+why = "Cold air outside and heated rooms inside pull water from skin. Gentle cleansing, layered hydration and a richer cream help the barrier hold on."
+am = [
+  "Rinse with lukewarm water or a cream cleanser",
+  "Hydrating toner, patted in two thin layers",
+  "Ceramide or squalane moisturizer",
+  "Sunscreen SPF 30+, even on grey days",
+]
+pm = [
+  "Gentle cleanser; skip foaming or scrubby washes",
+  "Hydrating toner on damp skin",
+  "Urea or ceramide cream on dry patches",
+  "A few drops of facial oil over the top if still tight",
+]
+key = ["ceramides", "urea", "squalane"]
+tips = [
+  "Hot showers and scrubbing flakes make dryness worse.",
+  "A humidifier at night helps when the heating is on.",
+]
+
+[[routine]]
+id = "combination"
+area = "skin"
+concern = "Combination skin"
+title = "The combination routine"
+hook = "Oily T-zone, dry cheeks? Treat them differently"
+why = "Combination skin makes more oil in the T-zone and less on the cheeks, so light layers everywhere and targeted steps work better than one heavy product."
+am = [
+  "Gentle gel cleanser",
+  "Hydrating toner all over",
+  "Niacinamide serum, focused on the T-zone",
+  "Light gel cream; a little extra on the cheeks",
+  "Sunscreen SPF 30+",
+]
+pm = [
+  "Double cleanse if you wore sunscreen or makeup",
+  "Hydrating toner",
+  "BHA on the nose and chin, 2-3 nights a week",
+  "Moisturizer, richer on dry areas",
+]
+key = ["niacinamide", "bha", "hyaluronic-acid"]
+tips = [
+  "Multi-masking works: clay on the T-zone, hydrating mask on cheeks.",
+  "Skipping moisturizer won't make the T-zone less oily.",
+]
+
+[[routine]]
 id = "breakouts"
 area = "skin"
 concern = "Oily, breakout-prone skin"

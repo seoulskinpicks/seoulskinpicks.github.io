@@ -317,6 +317,41 @@ sources = [
 ]
 
 [[versus]]
+id = "ingredients-2026-12"
+year = 2026
+topic = "Ingredients"
+title = "Hot in Seoul vs. hot abroad"
+subtitle = "Dec 2026: Olive Young Awards vs. Black Friday"
+korea = [
+  {name = "Hyaluronic acid", why = "All top-3 serums at Olive Young Awards 2026 are HA"},
+  {name = "Madecassoside", why = "Mediheal's #1 mask and #1 pad, Olive Young Awards"},
+  {name = "PDRN", why = "PDRN + NAD serum: #1 pore serum, Hwahae H2 2026"},
+  {name = "Sea grape", why = "OY 'sea grape ampoule' searches +178% (Sept 2026)"},
+  {name = "White truffle", why = "d'Alba truffle mist: #1 mist, Olive Young Awards"},
+]
+global = [
+  {name = "Pore pads", why = "Medicube Zero Pore Pad: #1 Amazon US skincare (Nov)"},
+  {name = "Collagen", why = "Biodance collagen mask: #2 Amazon US skincare (Nov)"},
+  {name = "Ceramides", why = "Illiyoon ceramide cream: #4 Amazon US skincare (Nov)"},
+  {name = "PDRN", why = "Medicube PDRN sun stick: #2 on TikTok Shop US (Oct)"},
+  {name = "NAD+", why = "Medicube NAD+ serum: top 10 on TikTok Shop US (Oct)"},
+]
+both = ["PDRN"]
+next = [
+  {name = "HA spicule powder", why = "Kolmar Korea patented melt-in HA crystals (Oct 2026)"},
+  {name = "Cordycepin", why = "ODM UCL pitches it as a small-molecule PDRN rival"},
+  {name = "Vitamin E 'TOT'", why = "Kolmar's anti-aging material: national new tech (Nov)"},
+]
+basis = "Olive Young Awards 2026, Hwahae H2 2026 awards and Olive Young search data; Amazon US Black Friday ranks and TikTok Shop data as quoted by the press"
+sources = [
+  "https://www.meconomynews.com/news/articleView.html?idxno=204327",
+  "https://dealsite.co.kr/articles/173544",
+  "https://view.asiae.co.kr/article/2026112516184370974",
+  "https://jbiznews.com/korean-brands-take-eight-of-amazons-top-10-u-s-skincare-bestseller-spots/",
+  "https://www.netinfluencer.com/10-top-selling-products-on-tiktok-shop-in-october-2026/",
+]
+
+[[versus]]
 id = "searches-2026-10-15"
 year = 2026
 topic = "Ingredients"

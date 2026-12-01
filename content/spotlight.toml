@@ -27,6 +27,62 @@
 # English only (no Hangul). Claim-safe wording (helps, supports, known for, may).
 
 [[issue]]
+id = "2026-12-japan"
+region = "japan"
+date = "2026-12-01"
+title = "What's hot in Japan right now"
+hook = "Japan's K-beauty picks as 2026 wraps up"
+items = [
+  { name = "bonamedusa pore cream", signal = "#3 in @cosme's Korean Best Cosme Award 2026 (Nov 18)", why = "A silicone pore-blurring cream, known for helping smooth the look of pores and shine under makeup. A skincare-primer hybrid." },
+  { name = "K-beauty at Mega Wari", signal = "90 of Qoo10 Japan's top 100 beauty items were Korean (Nov 2026)", why = "PDRN showed up in 6 of the top 100 and cica in 5, so these are still the ingredients Japanese shoppers reach for most." },
+  { name = "Prep skin sheets", signal = "MILK TOUCH Prep Skin Pack launches in Japan (Nov 20, 2026)", why = "Small sheets used for about 3 minutes before makeup, in a calming cica type and a pore-care PDRN type. Korea's 'prep care' idea." },
+  { name = "Daily scalp care", signal = "@cosme's trend forecast for early 2027 (Nov 2026)", why = "Brush-tip scalp serums are tipped to become an everyday step. Korea's GLOWPICK CEO also named scalp skincare a 2027 trend." },
+]
+sources = [
+  "https://www.fashionsnap.com/article/2026-11-18/atcosme-best-cosmetics-2026/",
+  "https://tnnews.co.kr/archives/300196",
+  "https://www.wwdjapan.com/articles/2556227",
+  "https://www.wwdjapan.com/articles/2557087",
+]
+
+[[issue]]
+id = "2026-12-us"
+region = "us"
+date = "2026-12-01"
+title = "What's hot in the US right now"
+hook = "K-beauty took over Amazon's Black Friday"
+items = [
+  { name = "Medicube Zero Pore Pad 2.0", signal = "#1 in Amazon US skincare during Black Friday (Nov 25-26, 2026)", why = "Exfoliating toner pads that may help skin feel smoother and pores look refined. Medicube held 5 of the top 10 that day." },
+  { name = "Biodance collagen mask", signal = "#2 in Amazon US skincare during Black Friday (Nov 25, 2026)", why = "An overnight hydrogel mask known for a plump, dewy look by morning. 8 of the top 10 Amazon US skincare items were Korean." },
+  { name = "PDRN sun stick", signal = "Medicube: #2 product on TikTok Shop US in Oct 2026 ($3.7M)", why = "A swipe-on SPF stick with PDRN, easy to reapply over makeup. Sun care plus a trend ingredient in one." },
+  { name = "NAD+ serum", signal = "Medicube NAD+ EGF serum: #8 on TikTok Shop US in Oct 2026", why = "NAD+ is the new 'skin longevity' buzz ingredient, and it's trending in Japan too. Evidence for creams is still early." },
+]
+sources = [
+  "https://jbiznews.com/korean-brands-take-eight-of-amazons-top-10-u-s-skincare-bestseller-spots/",
+  "https://view.asiae.co.kr/article/2026112516184370974",
+  "https://www.netinfluencer.com/10-top-selling-products-on-tiktok-shop-in-october-2026/",
+]
+
+[[issue]]
+id = "2026-12-filings"
+region = "filings"
+date = "2026-12-01"
+title = "New patents and ingredient filings"
+hook = "New K-beauty patents filed and registered this fall"
+items = [
+  { name = "Euglena beta-glucan", signal = "Daebong LS: patent registered for a liposome form (Sept 30, 2026)", why = "Beta-glucan from euglena microalgae in a liposome, for hydrating formulas. Sold to brands as a raw material; no named products yet." },
+  { name = "Acorn-shell extract", signal = "Korea's forest science institute: 2 patents registered (Oct 2026)", why = "An extract of red-oak acorn shells, also listed in the international ingredient dictionary. Lab data only; the tech goes to companies next." },
+  { name = "Mugwort plant PDRN", signal = "Aekyung: Korean patent registered, PCT application filed (Sept 2026)", why = "DNA fragments from mugwort instead of salmon, one of 5 plant PDRN materials Aekyung has registered. A patent, not a product." },
+  { name = "Mesh-free hydrogel sheet", signal = "LS Cosmetics files 2 patent applications (Nov 30, 2026)", why = "A gel sheet that keeps its shape without a support mesh, planned for masks and eye patches. Filed, not granted; no products yet." },
+]
+sources = [
+  "https://news.mtn.co.kr/news-detail/2026093010083181683",
+  "https://www.cncnews.co.kr/news/article.html?no=11331",
+  "https://www.cncnews.co.kr/news/article.html?no=11267",
+  "https://www.cosmorning.com/news/article.html?no=54074",
+]
+
+[[issue]]
 id = "2026-11-japan"
 region = "japan"
 date = "2026-11-01"

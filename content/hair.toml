@@ -1108,3 +1108,142 @@ sources = [
   "https://www.bustle.com/style/the-14-best-korean-hair-products-you-can-find-stateside-50375",
 ]
 
+[[ingredient]]
+id = "hair-vinegar"
+name = "Hair vinegar"
+full_name = "Acidic hair rinse"
+nickname = "Meori sikcho"
+area = "hair"
+heat = "korea"
+heat_note = "4 of Hwahae's top 8 scalp packs (Nov 2026)"
+hot_since = 2025
+hook = "Korea's hair vinegar trend, decoded"
+what_it_is = "A low-pH rinse used after shampoo. Korean hair vinegars are mostly water with a little vinegar, plus conditioners and extracts, to leave hair smooth and fresh."
+origin = "Water, vinegar or acids, conditioners and extracts"
+benefits = [
+  "Helps hair feel smoother after an alkaline wash",
+  "May help reduce frizz and tangling",
+  "Helps rinse away residue for a fresh feel",
+]
+best_for = ["Dull, frizzy hair", "Hair that feels coated"]
+when = "After shampoo"
+how_to_use = [
+  "Dilute in water if the label says so",
+  "Pour over scalp and lengths after shampoo",
+  "Leave briefly, then rinse; keep away from eyes",
+]
+pairs_with = ["Low-pH shampoo", "Panthenol", "Hair ceramides"]
+avoid_with = []
+good_to_know = [
+  "One bestseller lists vinegar at just 0.1%; conditioners do much of the smoothing.",
+  "Studies support low-pH care for frizz, not vinegar itself for scalp health.",
+  "Plain vinegar can sting: in one study, 73% felt discomfort at 0.5%.",
+]
+myth = "Hair vinegar is just diluted apple cider vinegar."
+fact = "One bestseller lists vinegar at just 0.1%. The rest is water, conditioners and plant extracts."
+keywords = ["hair vinegar"]
+examples = [
+  {brand = "A'pieu", product = "Raspberry Hair Vinegar"},
+  {brand = "A'pieu", product = "Mint Scalp Hair Vinegar"},
+  {brand = "Honest Lab", product = "Jeju Green Tangerine Hair Vinegar"},
+]
+hashtags = ["#hairvinegar", "#koreanhaircare", "#scalpcare"]
+sources = [
+  "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4541",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4158629",
+  "https://nationaleczema.org/acv-skin-barrier-ineffective/",
+  "https://m.oasis.co.kr/product/detail/70718?categoryId=4735",
+]
+
+[[ingredient]]
+id = "milk-thistle"
+name = "Milk thistle"
+full_name = "Silybum marianum extract"
+nickname = "Silymarin"
+area = "hair"
+heat = "korea"
+heat_note = "Olive Young Awards 2026 MD's Pick (DASHU)"
+hot_since = 2026
+hook = "Milk thistle shampoo: what the science really says"
+what_it_is = "Milk thistle is a flowering plant whose seeds give silymarin, an antioxidant extract. Korean scalp shampoos and ampoules now feature it."
+origin = "Milk thistle seeds (Silybum marianum)"
+benefits = [
+  "Antioxidant that may help protect the scalp",
+  "Supports a fresh, comfortable-feeling scalp",
+  "Fits into a gentle daily scalp routine",
+]
+best_for = ["Thinning-looking hair routines", "Oily or stressed scalps"]
+when = "Every wash"
+how_to_use = [
+  "Lather onto the scalp, not just the lengths",
+  "Massage for 1-2 minutes, then rinse well",
+  "Add a scalp ampoule on clean, towel-dried roots",
+]
+pairs_with = ["Caffeine", "Panthenol", "Biotin"]
+avoid_with = []
+good_to_know = [
+  "For hair, evidence is a lab study on scalp hair cells; there are no human hair trials.",
+  "Small trials tested silymarin cream on facial dark spots, not on hair.",
+  "Daisy-family plant: patch test if you have plant allergies.",
+]
+myth = "Milk thistle shampoo is proven to grow hair."
+fact = "Hair data so far are lab-only: silymarin helped scalp hair cells in a dish (2020). No human hair trials yet."
+keywords = ["milk thistle", "milkthistle"]
+examples = [
+  {brand = "DASHU", product = "Daily Milkthistle Blue Biome Scalp Shampoo"},
+  {brand = "DASHU", product = "Daily Milkthistle Spicule Shot Scalp Ampoule"},
+]
+hashtags = ["#milkthistle", "#scalpcare", "#koreanhaircare"]
+sources = [
+  "https://www.newstap.co.kr/news/articleView.html?idxno=338615",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7759063",
+  "https://jddonline.com/articles/dermatology/S1545961622P1304X",
+]
+
+[[ingredient]]
+id = "hair-ceramide"
+name = "Hair ceramides"
+full_name = "Ceramides for hair"
+nickname = "Cuticle glue"
+area = "hair"
+heat = "both"
+heat_note = "Rising in US haircare; in Korea's scalp top 10"
+hot_since = 2025
+hook = "Ceramides aren't just for your face"
+what_it_is = "Ceramides are lipids that help hold the cuticle scales of each hair together. Bleach, heat and harsh washing deplete them, so hair serums add them back."
+origin = "Lab-made or plant-derived lipids"
+benefits = [
+  "Helps replace lipids lost to bleach and heat",
+  "Supports smoother, less tangly hair",
+  "May help hair resist breakage",
+]
+best_for = ["Bleached or colored hair", "Heat-styled hair", "Rough, porous ends"]
+when = "After shampoo"
+how_to_use = [
+  "Apply a ceramide treatment to damp lengths",
+  "Leave 2-3 minutes, then rinse",
+  "Smooth a drop of serum on ends before styling",
+]
+pairs_with = ["Keratin", "Bond-building", "Argan oil"]
+avoid_with = []
+good_to_know = [
+  "Evidence is lab testing on hair strands, much of it by ingredient makers.",
+  "It smooths and protects lengths; it doesn't change how hair grows.",
+  "Look for 'ceramide' on the label, not just on the front of the pack.",
+]
+myth = "Ceramides only matter for skin."
+fact = "Hair has its own ceramides that help hold cuticle scales together, and damaged hair has fewer of them."
+keywords = ["ceramide"]
+examples = [
+  {brand = "mise en scene", product = "Salon10 Professional Cica Ceramide Oil Serum"},
+  {brand = "KERASYS", product = "Ceramide Extreme Damage Hair Serum"},
+  {brand = "Elizavecca", product = "CER-100 Collagen Ceramide Coating Protein Treatment"},
+]
+hashtags = ["#ceramides", "#damagedhair", "#koreanhaircare"]
+sources = [
+  "https://library.scconline.org/v062n06/41",
+  "https://www.cosmeticsandtoiletries.com/research/literature-data/article/21837070/restoring-hair-and-scalp-health-ceramide2-analog-for-conditioning-and-barrier-benefits",
+  "https://www.trendier.ai/ko/blog/global-hair-care-trends-2026-kr",
+  "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4541",
+]
+

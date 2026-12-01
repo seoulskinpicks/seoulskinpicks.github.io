@@ -18,6 +18,24 @@
 # sources = ["https://...", "https://..."]            # at least 2 public pages
 
 [[issue]]
+id = "2026-12"
+date = "2026-12-01"
+title = "What the K-beauty industry is betting on"
+hook = "4 lab bets Korean beauty makers are making for 2027"
+items = [
+  { name = "Melt-in HA spicules", signal = "Kolmar Korea secures a patent for HA crystal powder (Oct 29, 2026)", why = "Needle-shaped hyaluronic acid crystals that melt into skin, unlike sponge spicules. Serums and creams are planned; none on shelves yet." },
+  { name = "Vitamin E 'TOT'", signal = "Kolmar Korea material named a national new technology (Nov 5, 2026)", why = "A vitamin E material made to release when it meets an oxidizing molecule, for 'targeted' anti-aging. Lab stage; no launch date yet." },
+  { name = "Cordycepin", signal = "ODM UCL pitches it as a small-molecule PDRN rival (Nov 2026)", why = "A mushroom-derived molecule that worked at far lower doses than PDRN in lab cell tests. Cell data only so far; no human studies." },
+  { name = "Camellia flavonoid", signal = "Amorepacific study on aging skin's 'cell cleanup' (Nov 11, 2026)", why = "A camellia-seed flavonoid studied for autophagy in aged skin. A 4-week trial in women 60+ found less water loss; already in some lines." },
+]
+sources = [
+  "https://www.koreatimes.co.kr/business/companies/20261029/kolmar-korea-develops-powder-skin-care-that-melts-into-skin",
+  "https://www.fnnews.com/news/202611050930191789",
+  "https://cosmorning.com/news/article.html?no=53892",
+  "https://www.apgroup.com/int/ko/news/2026-11-11-1.html",
+]
+
+[[issue]]
 id = "2026-11"
 date = "2026-11-01"
 title = "What the K-beauty industry is betting on"

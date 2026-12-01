@@ -2616,6 +2616,329 @@ sources = [
 ]
 
 [[ingredient]]
+id = "white-truffle"
+name = "White truffle"
+full_name = "Tuber magnatum extract"
+nickname = "Italian white truffle"
+area = "skin"
+heat = "korea"
+heat_note = "#1 mist at Olive Young Awards 2026 (d'Alba)"
+hot_since = 2024
+hook = "Korea's #1 mist has truffle in it. What does it do?"
+what_it_is = "An extract of the Italian white truffle, an underground fungus. In skincare it's listed as a skin-conditioning extract, best known from d'Alba's viral spray serums."
+origin = "Italian white truffle (Tuber magnatum), a fungus"
+benefits = [
+  "Helps skin feel conditioned and comfortable",
+  "May support a smoother, glowier look",
+  "Adds an antioxidant-rich extract to mists and serums",
+]
+best_for = ["Dull-looking skin", "Dry skin that likes mists"]
+when = "AM & PM"
+how_to_use = [
+  "Shake a two-layer mist well before using",
+  "Mist after cleansing or over makeup from arm's length",
+  "Pat in, then follow with your serum or moisturizer",
+]
+pairs_with = ["Niacinamide", "Hyaluronic acid", "Peptides"]
+avoid_with = []
+good_to_know = [
+  "Evidence is thin: no human studies, only supplier lab tests on cells and skin samples.",
+  "In mists, glycerin and oils do much of the hydrating; truffle is a small part.",
+  "Some versions contain fragrance; check the label if you're sensitive.",
+]
+myth = "Truffle extract is a proven collagen booster."
+fact = "Collagen data come only from a supplier's lab tests on cells and skin samples. There are no human trials."
+keywords = ["white truffle"]
+examples = [
+  {brand = "d'Alba", product = "White Truffle First Spray Serum"},
+  {brand = "d'Alba", product = "White Truffle First Aromatic Spray Serum"},
+  {brand = "d'Alba", product = "White Truffle Double Serum & Cream"},
+]
+hashtags = ["#whitetruffle", "#dalba", "#kbeauty"]
+sources = [
+  "https://www.meconomynews.com/news/articleView.html?idxno=204327",
+  "https://patents.google.com/patent/US11083686",
+  "https://skinsort.com/products/d-alba/piedmont-italian-white-truffle-first-spray-serum",
+]
+
+[[ingredient]]
+id = "astaxanthin"
+name = "Astaxanthin"
+full_name = "Astaxanthin"
+nickname = "Red algae antioxidant"
+area = "skin"
+heat = "global"
+heat_note = "US searches up 300%+ YoY (late 2026)"
+hot_since = 2026
+hook = "The red antioxidant behind salmon's color, in a cream"
+what_it_is = "Astaxanthin is a red carotenoid pigment made by microalgae; it's what tints salmon and shrimp pink. Skincare uses small amounts as an antioxidant."
+origin = "Microalgae (Haematococcus pluvialis); often lab-made"
+benefits = [
+  "Antioxidant that helps defend against daily stress",
+  "May support a brighter, more radiant look",
+  "Pairs well in tone-evening formulas",
+]
+best_for = ["Dull-looking skin", "City-stressed skin"]
+when = "AM & PM"
+how_to_use = [
+  "Apply serum or capsule cream after toner",
+  "Pair with niacinamide or TXA for tone care",
+  "Always follow with sunscreen in the morning",
+]
+pairs_with = ["Niacinamide", "TXA", "Vitamin C"]
+avoid_with = []
+good_to_know = [
+  "Most skin studies are oral supplements; topical-only trials had 3-7 people.",
+  "It is not a UV filter, so you still need sunscreen.",
+  "It can tint formulas orange; that's normal.",
+]
+myth = "An astaxanthin cream works like the supplements, and like sunscreen."
+fact = "Most evidence is from pills; cream-only studies are tiny pilots. It doesn't block UV, so keep your SPF."
+keywords = ["astaxanthin"]
+examples = [
+  {brand = "SUNGBOON EDITOR", product = "Active Marine Astaxanthin Capsule Cream"},
+  {brand = "SUNGBOON EDITOR", product = "Active Marine Astaxanthin Capsule Serum"},
+  {brand = "Dr.Melaxin", product = "Astaxanthin Brightening Ampoule"},
+]
+hashtags = ["#astaxanthin", "#antioxidant", "#kbeauty"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5946307",
+  "https://www.paulaschoice.nl/en/astaxanthin/ingredient-astaxanthin.html",
+  "https://www.risingtrends.co/trends/skincare-trends-2026",
+  "https://www.ulta.com/p/active-marine-astaxanthin-capsule-cream-pimprod2056703",
+]
+
+[[ingredient]]
+id = "sea-grape"
+name = "Sea grape"
+full_name = "Caulerpa lentillifera extract"
+nickname = "Green caviar seaweed"
+area = "skin"
+heat = "korea"
+heat_note = "OY 'sea grape ampoule' searches +178% (Sept '26)"
+hot_since = 2026
+hook = "The bubbly seaweed Korea is searching for"
+what_it_is = "Sea grape is a green seaweed with tiny grape-like bubbles, eaten in Okinawa and Southeast Asia. Korean ampoules now use its extract for soothing, pore-care routines."
+origin = "Green seaweed (Caulerpa lentillifera)"
+benefits = [
+  "Helps skin feel hydrated and refreshed",
+  "May help skin look calmer",
+  "Brings plant polyphenols with antioxidant activity",
+]
+best_for = ["Oily or combination skin", "Skin that feels warm or stressed"]
+when = "AM & PM"
+how_to_use = [
+  "Apply 2-3 drops of ampoule after toner",
+  "Pat in gently, focusing on the T-zone",
+  "Seal with a light moisturizer, plus SPF by day",
+]
+pairs_with = ["Hyaluronic acid", "Niacinamide", "Centella"]
+avoid_with = []
+good_to_know = [
+  "Research is early: cell studies on inflammation markers only, no human skin trials.",
+  "No study shows sea grape shrinks pores; pore claims come from the full formula.",
+  "New botanical: patch test first if your skin is reactive.",
+]
+myth = "Sea grape is proven to shrink pores."
+fact = "Studies so far are lab tests on cells, not skin. Any pore effect would come from the whole product."
+keywords = ["sea grape"]
+examples = [
+  {brand = "mommy care", product = "Korean Sea Grape Pore Ampoule"},
+  {brand = "mommycare", product = "Sea Grape Lifting Ampoule"},
+  {brand = "Under ten", product = "Sea Grape Soothing Ampoule"},
+]
+hashtags = ["#seagrape", "#kbeauty", "#poreampoule"]
+sources = [
+  "https://m.inews24.com/v/2011407",
+  "https://mdpi.com/1420-3049/26/19/5734",
+  "https://www.dodoskin.com/en-ca/products/mommy-care-korean-sea-grape-pore-ampoule-50ml",
+]
+
+[[ingredient]]
+id = "jobs-tears"
+name = "Job's tears"
+full_name = "Coix lacryma-jobi seed extract"
+nickname = "Yulmu (adlay)"
+area = "skin"
+heat = "korea"
+heat_note = "OY Job's tears pack searches +50% (Sept 2026)"
+hot_since = 2026
+hook = "Yulmu: the grain Koreans pat on for clear skin"
+what_it_is = "Job's tears, or yulmu, is a grain grown across East Asia. Korean masks, pads and toners use the seed extract for a brighter, smoother look."
+origin = "Seeds of a grass (Coix lacryma-jobi)"
+benefits = [
+  "Helps skin look brighter and more even",
+  "Helps skin feel soft and hydrated",
+  "Gentle enough for wash-off masks and pads",
+]
+best_for = ["Dull or uneven-looking skin", "Rough texture"]
+when = "AM & PM"
+how_to_use = [
+  "Swipe a pad or toner over clean skin",
+  "Use a wash-off pack 1-3 times a week",
+  "Follow with moisturizer and daily SPF",
+]
+pairs_with = ["Niacinamide", "Rice", "Hyaluronic acid"]
+avoid_with = []
+good_to_know = [
+  "Brightening data come from cell studies; no human trials show tone changes yet.",
+  "A small mask test found a modest moisture boost, similar to other masks.",
+  "Grain extract: patch test if you react to cereals or grasses.",
+]
+myth = "Yulmu is a clinically proven brightening ingredient."
+fact = "Its brightening evidence is lab work on pigment cells. It's a gentle, traditional extract, not a proven one."
+keywords = ["job's tears", "jobs tears"]
+examples = [
+  {brand = "FULLY", product = "Vegan Job's Tears Niacin Grain Pack"},
+  {brand = "Ariul", product = "Skin Balance Job's Tears Enzyme Wash-Off Mask Pack"},
+  {brand = "mommy care", product = "Job's Tears Toner Pads"},
+]
+hashtags = ["#jobstears", "#yulmu", "#kbeauty"]
+sources = [
+  "https://m.inews24.com/v/2011407",
+  "https://www.mdpi.com/1420-3049/27/14/4626",
+  "https://ouci.dntb.gov.ua/works/4E1DgDq4",
+  "https://www.dodoskin.com/products/fully-vegan-job-s-tears-niacin-grain-pack-120ml",
+]
+
+[[ingredient]]
+id = "turmeric"
+name = "Turmeric"
+full_name = "Curcuma longa root extract"
+nickname = "Curcumin"
+area = "skin"
+heat = "global"
+heat_note = "Curcumin: #2 rising skincare search (Spate 2026)"
+hot_since = 2025
+hook = "Turmeric skincare: worth it, or just a yellow stain?"
+what_it_is = "Turmeric is a golden root; its main active is curcumin, a plant polyphenol. Korean brands now pair it with kojic acid and niacinamide for tone care."
+origin = "Root of the turmeric plant (Curcuma longa)"
+benefits = [
+  "Antioxidant that helps protect against daily stress",
+  "May help calm the look of redness",
+  "May support a more even-looking tone",
+]
+best_for = ["Uneven-looking tone", "Dull skin"]
+when = "AM & PM"
+how_to_use = [
+  "Use a turmeric toner or serum after cleansing",
+  "Layer moisturizer on top",
+  "Wear SPF daily when working on tone",
+]
+pairs_with = ["Kojic acid", "Niacinamide", "Vitamin C"]
+avoid_with = []
+good_to_know = [
+  "Human studies exist but are small, mostly on skin conditions, not cosmetic glow.",
+  "Curcumin breaks down in light and air; formulated products protect it.",
+  "It can stain, and skin reactions have been reported, so patch test.",
+]
+myth = "A kitchen turmeric mask does the same job as a turmeric serum."
+fact = "Curcumin is unstable and hard to dissolve. DIY pastes stain skin and can irritate more than formulas."
+keywords = ["turmeric", "curcumin"]
+examples = [
+  {brand = "medicube", product = "Kojic Acid Turmeric Niacinamide Serum"},
+  {brand = "medicube", product = "Kojic Acid Turmeric Resurfacing Toner"},
+]
+hashtags = ["#turmeric", "#curcumin", "#kbeauty"]
+sources = [
+  "https://karger.com/spp/article/doi/10.1159/000535100/870348/Clinical-Studies-on-Topical-Curcumin",
+  "https://link.springer.com/article/10.1007/s00403-023-02754-8",
+  "https://www.paulaschoice.co.uk/turmeric/ingredient-turmeric.html",
+  "https://cew.org/wp-content/uploads/dlm_uploads/2026/02/Spate_-2026BeautyWellnessPredictions_February2026.pdf",
+]
+
+[[ingredient]]
+id = "jojoba"
+name = "Jojoba"
+full_name = "Simmondsia chinensis seed oil"
+nickname = "Golden jojoba"
+area = "skin"
+heat = "korea"
+heat_note = "#1 new cleansing foam, Hwahae H2 2026 awards"
+hot_since = 2026
+hook = "Why a jojoba cleanser just topped Korea's awards"
+what_it_is = "Jojoba oil is pressed from the seeds of a desert shrub. Korean brands use golden jojoba in oils and gentle cleansers that clean without a stripped feel."
+origin = "Seeds of the jojoba shrub (Simmondsia chinensis)"
+benefits = [
+  "Helps cleansers feel gentle, not stripping",
+  "Helps skin feel soft and nourished",
+  "Light oil that sinks in without heaviness",
+]
+best_for = ["Dry or sensitive skin", "Tight-after-washing skin"]
+when = "AM & PM"
+how_to_use = [
+  "Lather a jojoba cleanser on damp skin, then rinse",
+  "Or press 2-3 drops of oil over moisturizer at night",
+  "Use a few drops in a balm cleanse to melt sunscreen",
+]
+pairs_with = ["Ceramides", "Panthenol", "Squalane"]
+avoid_with = []
+good_to_know = [
+  "Brands call jojoba similar to skin's own oil; human studies on jojoba skincare are few.",
+  "Award wins reflect user reviews, not lab tests.",
+  "Patch test any oil first if you're breakout-prone.",
+]
+myth = "Jojoba oil is identical to the oil your skin makes."
+fact = "Brands describe it as similar, not identical, to sebum. It's a gentle oil, not a copy of your skin."
+keywords = ["jojoba"]
+examples = [
+  {brand = "Nomadia", product = "Golden Jojoba 10% Dual Micro Bubble Cleanser"},
+  {brand = "AROMATICA", product = "Organic Golden Jojoba Oil"},
+  {brand = "PINKWONDER", product = "Jojoba Melting Bubble Cleanser"},
+]
+hashtags = ["#jojoba", "#kbeauty", "#gentlecleanser"]
+sources = [
+  "https://zdnet.co.kr/view/?no=20261118200347",
+  "https://global.aromatica.co/products/organic-golden-jojoba-oil",
+  "https://www.dodoskin.com/products/nomadia-golden-jojoba-10-dual-micro-bubble-cleanser-140ml",
+]
+
+[[ingredient]]
+id = "chamomile"
+name = "Chamomile"
+full_name = "Chamomilla recutita flower extract"
+nickname = ""
+area = "skin"
+heat = "global"
+heat_note = "US searches +41% YoY (Rising Trends, Nov '26)"
+hot_since = 2026
+hook = "Chamomile soothes, but it's not for every skin"
+what_it_is = "A daisy-family flower long used for calming care. Its extract contains bisabolol, chamazulene and flavonoids, and it shows up in Korean soothing toners."
+origin = "German or Roman chamomile flowers"
+benefits = [
+  "Helps skin feel soothed and comfortable",
+  "May help calm the look of redness",
+  "Adds antioxidant plant compounds",
+]
+best_for = ["Easily flushed skin", "Dry, tight-feeling skin"]
+when = "AM & PM"
+how_to_use = [
+  "Pat a chamomile toner in after cleansing",
+  "Layer a second coat on drier areas",
+  "Seal with a barrier moisturizer",
+]
+pairs_with = ["Panthenol", "Centella", "Ceramides"]
+avoid_with = ["Daisy-family allergies"]
+good_to_know = [
+  "Human evidence for chamomile skincare is thin; most support is traditional and lab-based.",
+  "It's a known daisy-family allergen: patch test if you react to daisies or ragweed.",
+  "Skip chamomile tea as an eye wash; it has caused eye irritation.",
+]
+myth = "Chamomile is natural, so it's safe for every sensitive skin."
+fact = "It's a known daisy-family allergen, and reactions have been reported. Patch test before using it."
+keywords = ["chamomile"]
+examples = [
+  {brand = "beplain", product = "Chamomile pH-Balanced Toner"},
+  {brand = "HYGGEE", product = "Relief Chamomile Gel Toner"},
+]
+hashtags = ["#chamomile", "#soothingskincare", "#kbeauty"]
+sources = [
+  "https://pro.dermnetnz.org/topics/chamomile",
+  "https://paulaschoice.co.uk/chamomile/ingredient-chamomile.html",
+  "https://www.risingtrends.co/trends/skincare-trends-2026",
+]
+
+[[ingredient]]
 id = "pn"
 name = "PN"
 full_name = "Polynucleotide"

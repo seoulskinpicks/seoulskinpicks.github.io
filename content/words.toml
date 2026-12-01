@@ -40,6 +40,17 @@ words = [
 ]
 
 [[set]]
+id = "labels"
+title = "Label words"
+hook = "4 words to spot on Korean labels"
+words = [
+  { ko = "저자극", rom = "jeojageuk", en = "low-irritation", note = "Seen as 'jeojageuk test completed' on labels. It means tested to be gentle, not that it suits everyone." },
+  { ko = "약산성", rom = "yaksanseong", en = "weakly acidic (low pH)", note = "Common on cleansers, shampoos and hair vinegars. Skin is naturally slightly acidic." },
+  { ko = "순하다", rom = "sunhada", en = "gentle, mild", note = "Reviewers write 'sunhaeyo' when a product feels gentle and didn't sting." },
+  { ko = "탈모완화", rom = "talmo wanhwa", en = "hair-loss care (certified)", note = "A Korean functional-cosmetic claim for easing hair-loss signs. It's cosmetic care, not medicine." },
+]
+
+[[set]]
 id = "shopping"
 title = "Shopping words"
 hook = "Words to know before your Olive Young haul"
