@@ -12757,38 +12757,53 @@
     },
     {
       "number": 114,
-      "date": "2026-11-30",
-      "source": "routine",
-      "key": "rt-dry-scalp",
+      "date": "2026-12-01",
+      "source": "skin",
+      "key": "ing-alpha-arbutin",
       "brand": "",
-      "name": "The comfy scalp routine: dry, itchy, tight scalp",
-      "link": "https://global.oliveyoung.com/product/detail?prdtNo=GA250933491",
+      "name": "Alpha arbutin",
+      "link": "https://global.oliveyoung.com/product/detail?prdtNo=GS261145712",
       "links": {},
       "products": [
         {
-          "brand": "lilyeve",
-          "name": "SCALP:TURN Cica PDRN Brush Ampoule",
+          "brand": "COSRX",
+          "name": "The Alpha-Arbutin 2 Discoloration Care Serum 50ml",
           "links": {
-            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA250933491"
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GS261145712"
           }
         }
       ],
-      "category": "routine",
+      "category": "skin",
       "folder": "114",
-      "slides": 6,
-      "caption": "Winter scalp feeling tight? Wash gentler, not less ✨\nRoutine builder · Dry, itchy, tight scalp\n\nA dry scalp often comes from harsh washing and dry indoor air. Mild cleansers and light, soothing scalp products help it feel comfortable.\n\n☀️ Morning\n1. Mist a soothing scalp tonic on dry patches\n2. Wear a hat outside in cold, windy weather\n3. Keep heavy styling products off the scalp\n\n🌙 Night\n1. Wash with lukewarm water, not hot\n2. Gentle amino acid shampoo, massaged with fingertips\n3. Conditioner on lengths only\n4. Panthenol or cica scalp ampoule on parts\n5. Dry the scalp fully before bed\n\n🧪 Key ingredients: Amino acids, Panthenol, Cica scalp care\n\n💡 Tips\n• Thick flakes, redness or strong itching: see a dermatologist.\n• Scratching with nails makes a dry scalp worse.\n\n🛍 Where to find them (link in bio → tap No.114)\n• lilyeve SCALP:TURN Cica PDRN Brush Ampoule (Cica scalp care)\n\nSave it, then tell me your concern for the next routine 👇\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\n🛍 Shop: link in bio → tap No.114\nInfo only, not medical advice. Patch test new products.\n.\n#skincareroutine #kbeauty #kbeautyroutine #koreanskincare",
-      "hook": "Winter scalp feeling tight? Wash gentler, not less",
+      "slides": 7,
+      "caption": "The brightening serum Japan voted No.1 this year 🧪\nIngredient 101 · Alpha arbutin (Alpha-arbutin)\n📍 Trending abroad: COSRX arbutin serum: #1 at Qoo10 Japan awards\n\nAlpha arbutin is a lab-made relative of a compound found in bearberry leaves. Brightening serums use it to target the look of dark spots and uneven tone.\n\n✨ What it does\n• Helps the look of dark spots fade over time\n• Supports a more even-looking skin tone\n• Known as a gentler brightening option\n\n👤 Best for: Dark spots, Uneven tone, Post-breakout marks\n🕐 When: AM & PM\n\n🧴 How to use\n1. Apply a few drops after toner, before cream\n2. Use it daily for several weeks; tone changes take time\n3. Wear SPF every morning or spots come back\n🤝 Pairs well with: Niacinamide, TXA, Sunscreen\n\n⚠️ Good to know\n• Human studies on arbutin serums are limited; much of the data is from the lab.\n• Without daily sunscreen, any brightening serum struggles to show results.\n• Patch test first if your skin reacts easily to new actives.\n\n❌ Myth: A brightening serum lightens your natural skin color.\n✅ Fact: Brightening serums target the look of spots and patchiness, not your natural skin tone.\n\n🛍 Where to find it (link in bio → tap No.114)\n• COSRX The Alpha-Arbutin 2 Discoloration Care Serum 50ml (⭐ 4.7, 529 reviews)\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\n🛍 Shop: link in bio → tap No.114\nInfo only, not medical advice. Patch test new products.\n📷 Photo: SHVETS production / Pexels\n.\n#alphaarbutin #skincareingredients #kbeauty #darkspots",
+      "hook": "The brightening serum Japan voted No.1 this year",
       "bullets": [
-        "For: Dry, itchy, tight scalp",
-        "Key ingredients: Amino acids, Panthenol, Cica scalp care",
-        "Thick flakes, redness or strong itching: see a dermatologist."
+        "Helps the look of dark spots fade over time",
+        "Supports a more even-looking skin tone",
+        "Known as a gentler brightening option"
       ],
-      "status": "failed",
+      "status": "published",
+      "photo_credit": "📷 Photo: SHVETS production / Pexels",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/114.mp4",
+        "cover": "reels/114.jpg",
+        "seconds": 30.35,
+        "track": "olive-glow",
+        "status": "published",
+        "media_id": "18123191350962033",
+        "permalink": "https://www.instagram.com/reel/DgZDH3GqYLd/"
+      },
       "story": {
         "image": "stories/114.jpg",
-        "status": "prepared"
+        "status": "published",
+        "media_id": "17898935325614741"
       },
-      "error": "Media ID is not available (code 9007/2207027)"
+      "ig_media_id": "18123191350962033",
+      "permalink": "https://www.instagram.com/reel/DgZDH3GqYLd/",
+      "card_skipped": true,
+      "published_at": "2026-12-01T12:48+09:00"
     }
   ],
   "tool_history": [
