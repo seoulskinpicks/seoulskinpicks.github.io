@@ -13950,11 +13950,26 @@
         "Most searched in Korea: Niacinamide",
         "#1 on Olive Young Global: Anua PDRN Hyaluronic Acid Hydrating Capsule Mist 100ml Double Pack"
       ],
-      "status": "prepared",
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/117.mp4",
+        "cover": "reels/117.jpg",
+        "seconds": 20.7,
+        "track": "night-routine",
+        "status": "published",
+        "media_id": "17932684239182304",
+        "permalink": "https://www.instagram.com/reel/DgffXj6veiq/"
+      },
       "story": {
         "image": "stories/117.jpg",
-        "status": "prepared"
-      }
+        "status": "published",
+        "media_id": "18173367394413002"
+      },
+      "ig_media_id": "17932684239182304",
+      "permalink": "https://www.instagram.com/reel/DgffXj6veiq/",
+      "card_skipped": true,
+      "published_at": "2026-12-04T00:50+09:00"
     }
   ],
   "tool_history": [
