@@ -14081,12 +14081,19 @@
         "Key ingredients: Amino acids, Panthenol, Cica scalp care",
         "Thick flakes, redness or strong itching: see a dermatologist."
       ],
-      "status": "failed",
+      "status": "prepared",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/120.mp4",
+        "cover": "reels/120.jpg",
+        "seconds": 24.45,
+        "track": "han-river",
+        "status": "prepared"
+      },
       "story": {
         "image": "stories/120.jpg",
         "status": "prepared"
-      },
-      "error": "Media ID is not available (code 9007/2207027)"
+      }
     }
   ],
   "tool_history": [
