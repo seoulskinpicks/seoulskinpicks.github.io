@@ -14273,6 +14273,41 @@
       "ig_media_id": "18155594353560411",
       "permalink": "https://www.instagram.com/p/Dgr0_L8Fgna/",
       "published_at": "2026-12-08T19:49+09:00"
+    },
+    {
+      "number": 125,
+      "date": "2026-12-09",
+      "source": "kbeauty",
+      "key": "kb-e5a6bf626312",
+      "brand": "Beauty of Joseon",
+      "name": "BoJ Relief Sun Rice",
+      "link": "https://global.oliveyoung.com/product/detail?prdtNo=GS260843027",
+      "links": {
+        "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GS260843027"
+      },
+      "category": "sunscreen",
+      "folder": "125",
+      "slides": 6,
+      "caption": "The sunscreen trending in Korea right now 🇰🇷\n🛍 Shop: link in bio → tap No.125\n\nBeauty of Joseon BoJ Relief Sun Rice\n📈 Olive Young Global #2 Suncare\n⭐ 4.9 average · 328 reviews on Olive Young\n\n✨ What a sunscreen does\n• The step Korean routines never skip\n• Korean sunscreens are known for light, wearable textures\n• Your daily shield against UV exposure\n\n🧪 Star ingredient: Rice (Rice water)\nExtracts, bran water or ferments made from rice. They bring ferulic acid, gamma-oryzanol, vitamin E-family antioxidants and starches that leave skin soft and dewy.\n\n🧴 How to use\n1. Use it as the last step of your morning routine\n2. Apply generously, about two finger-lengths for face and neck\n3. Reapply every 2 hours when you're outdoors\n\n🔗 Want it? Tap the link in my bio, then tap No.125 (Olive Young Global)\n🔖 Save this for your next haul\n\n.\n#koreansunscreen #oliveyoung #kbeauty #spfeveryday",
+      "hook": "The sunscreen trending in Korea right now",
+      "bullets": [
+        "The step Korean routines never skip",
+        "Korean sunscreens are known for light, wearable textures",
+        "Your daily shield against UV exposure"
+      ],
+      "status": "prepared",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/125.mp4",
+        "cover": "reels/125.jpg",
+        "seconds": 24.45,
+        "track": "night-routine",
+        "status": "prepared"
+      },
+      "story": {
+        "image": "stories/125.jpg",
+        "status": "prepared"
+      }
     }
   ],
   "tool_history": [
