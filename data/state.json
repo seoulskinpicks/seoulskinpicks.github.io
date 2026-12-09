@@ -14296,14 +14296,6 @@
         "Your daily shield against UV exposure"
       ],
       "status": "prepared",
-      "reel": {
-        "mode": "auto",
-        "video": "reels/125.mp4",
-        "cover": "reels/125.jpg",
-        "seconds": 24.45,
-        "track": "night-routine",
-        "status": "prepared"
-      },
       "story": {
         "image": "stories/125.jpg",
         "status": "prepared"
