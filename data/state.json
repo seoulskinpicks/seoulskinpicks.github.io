@@ -15661,6 +15661,103 @@
       "ig_media_id": "18353343595250099",
       "permalink": "https://www.instagram.com/p/Dg2iteoIEqq/",
       "published_at": "2026-12-12T23:41+09:00"
+    },
+    {
+      "number": 131,
+      "date": "2026-12-13",
+      "source": "myth",
+      "key": "my-bdrn+snail-mucin+spicule+txa",
+      "brand": "",
+      "name": "K-beauty myths vs. facts: BDRN, Snail mucin, Spicules, TXA",
+      "link": "",
+      "links": {},
+      "products": [],
+      "data": {
+        "items": [
+          {
+            "id": "bdrn",
+            "name": "BDRN",
+            "area": "skin",
+            "myth": "BDRN is a stronger, upgraded version of salmon PDRN.",
+            "fact": "No head-to-head studies compare them. 'Stronger' claims come from brands, not independent research.",
+            "sources": [
+              "https://tirtir.global/products/banana-bdrn-eye-serum",
+              "https://trymumuki.com/blogs/glow-skin-science/pdrn-vs-bdrn-which-one-is-actually-better-for-your-skin",
+              "https://www.drrachelho.com/blog/vegan-plant-phyto-pdrn-skincare/",
+              "https://www.gukjenews.com/news/articleView.html?idxno=3488021"
+            ]
+          },
+          {
+            "id": "snail-mucin",
+            "name": "Snail mucin",
+            "area": "skin",
+            "myth": "Snail mucin is backed by big clinical trials.",
+            "fact": "Lab and small studies look promising, but reviewers say larger, rigorous human trials are still needed.",
+            "sources": [
+              "https://www.etnews.com/20141218000341?m=1",
+              "https://www.prnewswire.com/news-releases/tiktok-viral-cosrx-snail-essence-secures-1-best-seller-position-in-amazons-beauty--personal-care-category-and-just-got-restocked-301828494.html",
+              "https://www.dermatologytimes.com/view/current-clinical-and-aesthetic-applications-of-snail-mucin",
+              "https://www.refinery29.com/en-us/snail-mucin-benefits-allergy"
+            ]
+          },
+          {
+            "id": "spicule",
+            "name": "Spicules",
+            "area": "skin",
+            "myth": "More tingling means it's working better.",
+            "fact": "Tingling is just spicules in the surface layer. Strong burning or lasting redness means back off.",
+            "sources": [
+              "https://www.drrachelho.com/blog/micro-spicule-skincare-review/",
+              "https://chemistconfessions.com/blogs/reedle-shot-deep-dive-science-of-spicules-in-skincare",
+              "https://www.marieclaire.co.uk/beauty/skincare/spicules-skincare",
+              "https://oneeyebeauty.com/olive-young-awards-2025-top-10-well-aging-skincare-winners/"
+            ]
+          },
+          {
+            "id": "txa",
+            "name": "TXA",
+            "area": "skin",
+            "myth": "TXA is an acid, so it will peel or sensitize your skin.",
+            "fact": "It's an amino-acid derivative, not an exfoliant, and is generally well tolerated.",
+            "sources": [
+              "https://www.sisajournal-e.com/news/articleView.html?idxno=423873",
+              "https://incidecoder.com/ingredients/tranexamic-acid",
+              "https://oneeyebeauty.com/olive-young-awards-2025-top-10-well-aging-skincare-winners/",
+              "https://skinsort.com/products/products-with-tranexamic-acid-from-korean-brands"
+            ]
+          }
+        ]
+      },
+      "category": "myth",
+      "folder": "131",
+      "slides": 6,
+      "caption": "4 K-beauty myths, fact-checked 🔍\nMyth or fact? Swipe before you read the answers.\n\n🧪 BDRN\n❌ Myth: BDRN is a stronger, upgraded version of salmon PDRN.\n✅ Fact: No head-to-head studies compare them. 'Stronger' claims come from brands, not independent research.\n\n🧪 Snail mucin\n❌ Myth: Snail mucin is backed by big clinical trials.\n✅ Fact: Lab and small studies look promising, but reviewers say larger, rigorous human trials are still needed.\n\n🧪 Spicules\n❌ Myth: More tingling means it's working better.\n✅ Fact: Tingling is just spicules in the surface layer. Strong burning or lasting redness means back off.\n\n🧪 TXA\n❌ Myth: TXA is an acid, so it will peel or sensitize your skin.\n✅ Fact: It's an amino-acid derivative, not an exfoliant, and is generally well tolerated.\n\nWhich one did you believe? Tell me below 👇\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\nInfo only, not medical advice. Patch test new products.\n.\n#skincaremyths #kbeauty #skincarefacts #koreanskincare",
+      "hook": "4 K-beauty myths, fact-checked",
+      "bullets": [
+        "BDRN: No head-to-head studies compare them. 'Stronger' claims come from brands, not independent research.",
+        "Snail mucin: Lab and small studies look promising, but reviewers say larger, rigorous human trials are still needed.",
+        "Spicules: Tingling is just spicules in the surface layer. Strong burning or lasting redness means back off."
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/131.mp4",
+        "cover": "reels/131.jpg",
+        "seconds": 24.45,
+        "track": "seoul-morning",
+        "status": "published",
+        "media_id": "17873222490661896",
+        "permalink": "https://www.instagram.com/reel/Dg4GO74zcb1/"
+      },
+      "story": {
+        "image": "stories/131.jpg",
+        "status": "published",
+        "media_id": "17900787771419017"
+      },
+      "ig_media_id": "17873222490661896",
+      "permalink": "https://www.instagram.com/reel/Dg4GO74zcb1/",
+      "card_skipped": true,
+      "published_at": "2026-12-13T14:11+09:00"
     }
   ],
   "tool_history": [
