@@ -15789,6 +15789,51 @@
       "ig_media_id": "18443123596198291",
       "permalink": "https://www.instagram.com/p/Dg49cIFjrj4/",
       "published_at": "2026-12-13T22:13+09:00"
+    },
+    {
+      "number": 133,
+      "date": "2026-12-14",
+      "source": "skin",
+      "key": "ing-honey",
+      "brand": "",
+      "name": "Honey",
+      "link": "https://global.oliveyoung.com/product/detail?prdtNo=GA240523667",
+      "links": {},
+      "products": [
+        {
+          "brand": "Beauty of Joseon",
+          "name": "Ground Rice and Honey Glow Mask 150ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA240523667"
+          }
+        }
+      ],
+      "category": "skin",
+      "folder": "133",
+      "slides": 7,
+      "caption": "Honey masks: sweet glow or sticky hype? 🧪\nIngredient 101 · Honey (Honey & honey extract)\n📍 Trending abroad: I'm From Honey Mask: a K-beauty bestseller abroad\n\nHoney is a natural humectant: it pulls water into the skin. K-beauty honey masks and creams use it for a soft, glowy, cushioned feel.\n\n✨ What it does\n• Helps skin hold on to moisture\n• Leaves skin feeling soft and glowy\n• Supports a calm, comfortable feel\n\n👤 Best for: Dry, dull skin, Rough texture, Winter dryness\n🕐 When: PM\n\n🧴 How to use\n1. Spread a honey mask over clean, dry skin\n2. Leave 10–20 minutes, then rinse with lukewarm water\n3. Use 1–2 times a week, then moisturize\n🤝 Pairs well with: Propolis, Ceramides, Hyaluronic acid\n🚫 Don't mix with: Bee product allergy\n\n⚠️ Good to know\n• Reviews of honey in dermatology focus on wound care, not cosmetic masks.\n• Cosmetic benefits are mostly about moisture; strong claims lack data.\n• Skip it if you're allergic to bee products or pollen.\n\n❌ Myth: Raw kitchen honey works just like a honey skincare mask.\n✅ Fact: Kitchen honey can moisturize, but it's messy and unpreserved. Masks are made for skin and easier to rinse.\n\n🛍 Where to find it (link in bio → tap No.133)\n• Beauty of Joseon Ground Rice and Honey Glow Mask 150ml (⭐ 4.7, 740 reviews)\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\n🛍 Shop: link in bio → tap No.133\nInfo only, not medical advice. Patch test new products.\n📷 Photo: Mike Murray / Pexels\n.\n#honeymask #skincareingredients #kbeauty #glowyskin",
+      "hook": "Honey masks: sweet glow or sticky hype?",
+      "bullets": [
+        "Helps skin hold on to moisture",
+        "Leaves skin feeling soft and glowy",
+        "Supports a calm, comfortable feel"
+      ],
+      "status": "failed",
+      "photo_credit": "📷 Photo: Mike Murray / Pexels",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/133.mp4",
+        "cover": "reels/133.jpg",
+        "seconds": 30.35,
+        "track": "night-routine",
+        "status": "failed",
+        "error": "Instagram API에 연결하지 못했어요: HTTP 500"
+      },
+      "story": {
+        "image": "stories/133.jpg",
+        "status": "prepared"
+      },
+      "error": "Instagram API에 연결하지 못했어요: HTTP 500"
     }
   ],
   "tool_history": [
