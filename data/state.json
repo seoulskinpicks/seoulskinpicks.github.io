@@ -15818,22 +15818,16 @@
         "Leaves skin feeling soft and glowy",
         "Supports a calm, comfortable feel"
       ],
-      "status": "failed",
+      "status": "published",
       "photo_credit": "📷 Photo: Mike Murray / Pexels",
-      "reel": {
-        "mode": "auto",
-        "video": "reels/133.mp4",
-        "cover": "reels/133.jpg",
-        "seconds": 30.35,
-        "track": "night-routine",
-        "status": "failed",
-        "error": "Instagram API에 연결하지 못했어요: HTTP 500"
-      },
       "story": {
         "image": "stories/133.jpg",
-        "status": "prepared"
+        "status": "published",
+        "media_id": "18392227654232016"
       },
-      "error": "Instagram API에 연결하지 못했어요: HTTP 500"
+      "ig_media_id": "18031242572928515",
+      "permalink": "https://www.instagram.com/p/Dg7mwXoIWG5/",
+      "published_at": "2026-12-14T22:53+09:00"
     }
   ],
   "tool_history": [
