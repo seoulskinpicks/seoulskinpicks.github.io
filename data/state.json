@@ -15828,6 +15828,127 @@
       "ig_media_id": "18031242572928515",
       "permalink": "https://www.instagram.com/p/Dg7mwXoIWG5/",
       "published_at": "2026-12-14T22:53+09:00"
+    },
+    {
+      "number": 134,
+      "date": "2026-12-15",
+      "source": "combo",
+      "key": "cb-jericho-rose+caviar+sulfur+licorice",
+      "brand": "",
+      "name": "Mix & match: Jericho rose, Caviar, Sulfur, Licorice",
+      "link": "",
+      "links": {},
+      "products": [],
+      "data": {
+        "items": [
+          {
+            "id": "jericho-rose",
+            "name": "Jericho rose",
+            "area": "skin",
+            "pairs": [
+              "Collagen",
+              "Hyaluronic acid",
+              "Peptides"
+            ],
+            "benefit": "Helps skin feel hydrated and plump",
+            "avoid": [
+              "Peel films on irritated skin"
+            ],
+            "when": "PM",
+            "sources": [
+              "https://global.oliveyoung.com/product/detail?prdtNo=GA250530794",
+              "https://www.specialchem.com/cosmetics/inci-ingredients/selaginella-lepidophylla-extract"
+            ]
+          },
+          {
+            "id": "caviar",
+            "name": "Caviar",
+            "area": "skin",
+            "pairs": [
+              "PDRN",
+              "Ceramides",
+              "Peptides"
+            ],
+            "benefit": "Helps skin feel hydrated and cushioned",
+            "avoid": [
+              "Fish allergy"
+            ],
+            "when": "AM & PM",
+            "sources": [
+              "https://www.parisselectbook.com/en/2026/12/05/korean-brand-biodance-slips-caviar-into-a-facial-treatment-priced-at-30-euros/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC10500528"
+            ]
+          },
+          {
+            "id": "sulfur",
+            "name": "Sulfur",
+            "area": "skin",
+            "pairs": [
+              "Niacinamide",
+              "Ceramides",
+              "Centella"
+            ],
+            "benefit": "Helps absorb excess oil",
+            "avoid": [
+              "Strong retinoids on same night"
+            ],
+            "when": "PM",
+            "sources": [
+              "https://jddonline.com/articles/dermatology/S1545961604P0427X",
+              "https://www.whowhatwear.com/beauty/skin/sulfur-in-skincare"
+            ]
+          },
+          {
+            "id": "licorice",
+            "name": "Licorice",
+            "area": "skin",
+            "pairs": [
+              "Niacinamide",
+              "Vitamin C",
+              "Alpha arbutin"
+            ],
+            "benefit": "May help fade the look of dark spots",
+            "avoid": [
+              "Retinol in the same step"
+            ],
+            "when": "AM & PM",
+            "sources": [
+              "https://www.aol.com/articles/licorice-extract-fade-dark-spots-121500459.html",
+              "https://www.mdpi.com/2079-9284/9/1/7"
+            ]
+          }
+        ]
+      },
+      "category": "combo",
+      "folder": "134",
+      "slides": 6,
+      "caption": "Mix & match: what to layer, what to space out 🧩\nA quick pairing cheat sheet from our Ingredient 101 notes.\n\n🧪 Jericho rose (PM)\n✅ Pairs well with: Collagen, Hyaluronic acid, Peptides\n⏸ Space out from: Peel films on irritated skin\n\n🧪 Caviar (AM & PM)\n✅ Pairs well with: PDRN, Ceramides, Peptides\n⏸ Space out from: Fish allergy\n\n🧪 Sulfur (PM)\n✅ Pairs well with: Niacinamide, Ceramides, Centella\n⏸ Space out from: Strong retinoids on same night\n\n🧪 Licorice (AM & PM)\n✅ Pairs well with: Niacinamide, Vitamin C, Alpha arbutin\n⏸ Space out from: Retinol in the same step\n\nNew to an active? Add one product at a time and patch test first.\nWhat combo do you want checked next? 👇\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\nInfo only, not medical advice. Patch test new products.\n.\n#skincarelayering #kbeauty #skincaretips #koreanskincare",
+      "hook": "Mix & match: what to layer, what to space out",
+      "bullets": [
+        "Jericho rose + Collagen",
+        "Caviar + PDRN",
+        "Sulfur + Niacinamide"
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/134.mp4",
+        "cover": "reels/134.jpg",
+        "seconds": 24.45,
+        "track": "olive-glow",
+        "status": "published",
+        "media_id": "18020111612956517",
+        "permalink": "https://www.instagram.com/reel/Dg92PHKITsP/"
+      },
+      "story": {
+        "image": "stories/134.jpg",
+        "status": "published",
+        "media_id": "18139909693635550"
+      },
+      "ig_media_id": "18020111612956517",
+      "permalink": "https://www.instagram.com/reel/Dg92PHKITsP/",
+      "card_skipped": true,
+      "published_at": "2026-12-15T19:47+09:00"
     }
   ],
   "tool_history": [
