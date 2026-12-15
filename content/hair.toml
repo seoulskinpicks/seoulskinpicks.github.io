@@ -1156,6 +1156,135 @@ sources = [
 ]
 
 [[ingredient]]
+id = "beer-yeast"
+name = "Beer yeast"
+full_name = "Brewer's yeast extract"
+nickname = "Korea's beer shampoo"
+area = "hair"
+heat = "korea"
+heat_note = "LG H&H's Dr.Groot beer yeast line"
+hot_since = 2022
+hook = "Beer yeast shampoo: why Korea is pouring it on"
+what_it_is = "Beer yeast shampoos use brewer's yeast extract, rich in B vitamins and amino acids. In Korea it is a big scalp-care shampoo trend, often with probiotics."
+origin = "Yeast used in brewing beer (Saccharomyces)"
+benefits = [
+  "Helps the scalp feel fresh and clean",
+  "Supports a comfortable, less dry-feeling scalp",
+  "Adds a light, bouncy feel to roots",
+]
+best_for = ["Oily or itchy scalps", "Flat, thin-looking hair"]
+when = "Every wash"
+how_to_use = [
+  "Lather onto a wet scalp, not just the lengths",
+  "Massage for 1-2 minutes, then rinse well",
+  "Follow with conditioner on mid-lengths and ends",
+]
+pairs_with = ["Probiotics", "Salicylic acid", "Panthenol"]
+avoid_with = []
+good_to_know = [
+  "Claims come from brand tests (e.g. scalp moisture); no independent hair trials.",
+  "Yeast amounts vary a lot; one listing's ppm figures don't even match.",
+  "Hair-loss claims depend on other actives in the formula, not just the yeast.",
+]
+myth = "Beer yeast shampoo makes hair grow back."
+fact = "No published human trials test beer yeast shampoo for hair growth. Claims come from brand scalp tests."
+keywords = ["beer yeast", "brewer's yeast"]
+examples = [
+  {brand = "ASHROLEN", product = "Beer Yeast Shampoo"},
+  {brand = "Dr.Groot", product = "Microbiome Beer Yeast Shampoo"},
+]
+hashtags = ["#beeryeastshampoo", "#scalpcare", "#koreanhaircare"]
+sources = [
+  "https://www.cosmeticsdesign-asia.com/Article/2022/10/04/lg-h-h-s-dr.-groot-brews-up-microbiome-friendly-shampoo-to-mitigate-hair-loss",
+  "https://www.dodoskin.com/collections/viral-in-korea/products/ashrolen-beer-yeast-shampoo-500ml",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11677532/",
+]
+
+[[ingredient]]
+id = "scalp-niacinamide"
+name = "Niacinamide"
+full_name = "Niacinamide for the scalp"
+nickname = "Vitamin B3, now for scalps"
+area = "hair"
+heat = "both"
+heat_note = "Allure Korea's H2 2026 haircare keyword"
+hot_since = 2026
+hook = "Niacinamide for your scalp: skincare moves up"
+what_it_is = "Niacinamide (vitamin B3) is a skincare star, and scalp ampoules and serums in Korea and the US now use it to help balance oily scalps."
+origin = "Vitamin B3, lab-made"
+benefits = [
+  "Helps an oily scalp feel more balanced",
+  "Supports a fresh, comfortable-feeling scalp",
+  "May help stretch time between washes",
+]
+best_for = ["Oily scalps", "Scalps that feel greasy fast"]
+when = "Daily"
+how_to_use = [
+  "Part hair and apply a scalp serum to the roots",
+  "Massage in gently with your fingertips",
+  "Use on a clean or towel-dried scalp; no rinse",
+]
+pairs_with = ["Salicylic acid", "Peptides", "Probiotics"]
+avoid_with = []
+good_to_know = [
+  "Scalp claims are mostly brand claims; hair studies on niacinamide are few.",
+  "Most of its evidence comes from facial skin, not from hair growth.",
+  "Choose leave-on scalp serums; shampoos rinse it off quickly.",
+]
+myth = "Niacinamide scalp serum is a proven hair-loss fix."
+fact = "It is sold to balance oily scalps. Studies on niacinamide for hair growth are few and not conclusive."
+keywords = ["niacinamide"]
+examples = [
+  {brand = "Act+Acre", product = "4% Niacinamide Scalp Serum For Oily Scalp + Hair"},
+]
+hashtags = ["#scalpserum", "#niacinamide", "#scalpcare"]
+sources = [
+  "https://www.allurekorea.com/2026/08/05/part-2-2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-%EB%B7%B0%ED%8B%B0-%ED%95%AB-%ED%82%A4%EC%9B%8C%EB%93%9C",
+  "https://www.sephora.com/product/act-acre-4-niacinamide-scalp-serum-for-oily-scalp-hair-P513880",
+]
+
+[[ingredient]]
+id = "castor-oil"
+name = "Castor oil"
+full_name = "Ricinus communis seed oil"
+nickname = "Grandma's hair oil"
+area = "hair"
+heat = "global"
+heat_note = "Viral hair hack checked by Derm Times (Oct 2026)"
+hot_since = 2024
+hook = "Castor oil for hair growth? What derms really say"
+what_it_is = "Castor oil is a thick oil pressed from castor beans, rich in ricinoleic acid. It went viral on TikTok as a hair-growth hack and a hair-oiling staple."
+origin = "Seeds of the castor plant (Ricinus communis)"
+benefits = [
+  "Helps hair look shinier and smoother",
+  "Coats strands to help reduce dry, rough feel",
+  "Supports a nourishing hair-oiling ritual",
+]
+best_for = ["Dry, dull lengths", "Hair-oiling routines"]
+when = "1-2x a week"
+how_to_use = [
+  "Mix a few drops with a lighter oil",
+  "Smooth onto lengths; use very little on the scalp",
+  "Shampoo out well after 30-60 minutes",
+]
+pairs_with = ["Argan oil", "Rosemary", "Hair ceramides"]
+avoid_with = ["Large amounts on long hair"]
+good_to_know = [
+  "A 2026 review: hair-growth claims are cultural, not shown in human trials.",
+  "Rare cases of sudden hair tangling (felting) after use are reported.",
+  "It can cause contact allergy in some people; patch test first.",
+]
+myth = "Castor oil makes hair grow faster and thicker."
+fact = "Derms say it can make hair look better, but there is no strong clinical evidence it grows hair."
+keywords = ["castor oil"]
+examples = []
+hashtags = ["#castoroil", "#hairoiling", "#haircare"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978418",
+  "https://www.dermatologytimes.com/view/social-media-mythbusters-can-castor-oil-really-grow-hair-",
+]
+
+[[ingredient]]
 id = "milk-thistle"
 name = "Milk thistle"
 full_name = "Silybum marianum extract"

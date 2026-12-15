@@ -2894,6 +2894,361 @@ sources = [
 ]
 
 [[ingredient]]
+id = "volufiline"
+name = "Volufiline"
+full_name = "Anemarrhena root extract (sarsasapogenin)"
+nickname = "'Filler in a bottle'"
+area = "skin"
+heat = "both"
+heat_note = "Viral 'filler alternative' (Oct 2026)"
+hot_since = 2026
+hook = "Volufiline: 'filler in a bottle' or just hype?"
+what_it_is = "Volufiline is a trademarked ingredient from supplier Sederma: a plant root extract (sarsasapogenin) in an oil carrier. Volume serums from d'Alba and others feature it."
+origin = "Root of Anemarrhena asphodeloides, a Chinese medicinal plant"
+benefits = [
+  "May help skin look a little plumper and fuller",
+  "Supports a smooth, cushioned feel in serums and balms",
+  "Fits easily into a peptide or PDRN routine",
+]
+best_for = ["Skin that looks less full", "Early fine lines"]
+when = "AM & PM"
+how_to_use = [
+  "Apply after toner, on clean skin",
+  "Press a few drops into cheeks and under-eyes",
+  "Seal with moisturizer; add SPF in the morning",
+]
+pairs_with = ["Peptides", "PDRN", "Hyaluronic acid"]
+avoid_with = []
+good_to_know = [
+  "Main data is the supplier's own small study (28 women); results were not significant.",
+  "Dermatologists say it is not a replacement for filler.",
+  "Supplier suggests about 5% in a formula; '92%' labels mean the blend, not pure extract.",
+]
+myth = "Volufiline serum gives the same volume as a filler injection."
+fact = "The only study is a small supplier trial with modest, non-significant results. Think subtle plumping at best."
+keywords = ["volufiline"]
+examples = [
+  {brand = "d'Alba", product = "White Truffle Intensive Volufiline Ampoule"},
+  {brand = "The Ordinary", product = "Volufiline 92% + Pal-Isoleucine 1% Plumping Serum"},
+]
+hashtags = ["#volufiline", "#plumpskin", "#kbeauty"]
+sources = [
+  "https://www.marieclaire.co.uk/beauty/skincare/what-is-volufiline-skincare",
+  "https://www.newbeauty.com/view/what-is-volufiline",
+  "https://www.mirai-skin.com/blogs/news/what-is-volufiline-filler-in-a-bottle",
+  "https://www.koreanskincarecoach.com/blog/the-new-k-beauty-products-that-could-shape-2027",
+]
+
+[[ingredient]]
+id = "caviar"
+name = "Caviar"
+full_name = "Caviar extract, oil and 'caviar water'"
+nickname = "Fish-roe skincare"
+area = "skin"
+heat = "korea"
+heat_note = "Biodance launched a caviar PDRN line (Dec 2026)"
+hot_since = 2026
+hook = "Caviar on your face: luxury or real hydration?"
+what_it_is = "Caviar skincare uses sturgeon roe as an extract, oil or 'caviar water'. Korean brands like Biodance now pair it with PDRN in boosters and eye creams."
+origin = "Sturgeon fish roe (eggs)"
+benefits = [
+  "Helps skin feel hydrated and cushioned",
+  "Supports a soft, glowy-looking finish",
+  "Adds rich lipids that leave skin feeling smooth",
+]
+best_for = ["Dry, dull-looking skin", "Mature skin routines"]
+when = "AM & PM"
+how_to_use = [
+  "Apply after toner as a booster or serum",
+  "Pat a small amount around eyes or all over the face",
+  "Follow with moisturizer; add SPF by day",
+]
+pairs_with = ["PDRN", "Ceramides", "Peptides"]
+avoid_with = ["Fish allergy"]
+good_to_know = [
+  "A 2023 study of a 15% caviar oil balm was run by its makers, without placebo.",
+  "Big hydration numbers in ads come from small brand studies, not independent trials.",
+  "Fish-derived: skip it or patch test first if you have a fish allergy.",
+]
+myth = "Caviar skincare works because it is a luxury ingredient."
+fact = "Caviar's lipids can help skin feel moist, but research is small and maker-run. Price is not proof."
+keywords = ["caviar"]
+examples = [
+  {brand = "Biodance", product = "Caviar PDRN Liposome Bubble Booster"},
+  {brand = "Biodance", product = "Caviar PDRN Eye Cream"},
+]
+hashtags = ["#caviarskincare", "#biodance", "#kbeauty"]
+sources = [
+  "https://www.parisselectbook.com/en/2026/12/05/korean-brand-biodance-slips-caviar-into-a-facial-treatment-priced-at-30-euros/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10500528",
+  "https://www.koreanskincarecoach.com/blog/the-new-k-beauty-products-that-could-shape-2027",
+]
+
+[[ingredient]]
+id = "sulfur"
+name = "Sulfur"
+full_name = "Sulfur (colloidal or precipitated)"
+nickname = "Old-school acne helper"
+area = "skin"
+heat = "both"
+heat_note = "numbuzin 2% sulfur foam: tipped for 2027"
+hot_since = 2026
+hook = "Sulfur is back: the smelly old acne helper returns"
+what_it_is = "Sulfur is a mineral used on skin for over a century. It helps absorb oil and gently exfoliates, and K-beauty brands now add it to cleansers and pads."
+origin = "Natural mineral element"
+benefits = [
+  "Helps absorb excess oil",
+  "Gently exfoliates to help keep pores clear",
+  "Supports calmer-looking, blemish-prone skin",
+]
+best_for = ["Oily, blemish-prone skin", "Spot care"]
+when = "PM"
+how_to_use = [
+  "Start with a wash-off sulfur cleanser or mask",
+  "Use a few times a week, then build up slowly",
+  "Follow with a gentle moisturizer to avoid dryness",
+]
+pairs_with = ["Niacinamide", "Ceramides", "Centella"]
+avoid_with = ["Strong retinoids on same night"]
+good_to_know = [
+  "A dermatology review says side effects are rare, mostly mild irritation.",
+  "It can be drying; dermatologists warn about use on a damaged skin barrier.",
+  "The smell is real: some newer formulas are milder.",
+]
+myth = "Sulfur is an outdated ingredient that nobody uses anymore."
+fact = "Sulfur has long been used for acne-prone skin, and derms still recommend it. K-beauty cleansers bring it back."
+keywords = ["sulfur", "sulphur"]
+examples = [
+  {brand = "numbuzin", product = "No.0 Zero Blemish Clarifying 2% Sulfur Cleansing Foam"},
+  {brand = "The Ordinary", product = "Sulfur 10% Powder-To-Cream Concentrate"},
+]
+hashtags = ["#sulfur", "#acneproneskin", "#kbeauty"]
+sources = [
+  "https://jddonline.com/articles/dermatology/S1545961604P0427X",
+  "https://www.whowhatwear.com/beauty/skin/sulfur-in-skincare",
+  "https://www.koreanskincarecoach.com/blog/the-new-k-beauty-products-that-could-shape-2027",
+]
+
+[[ingredient]]
+id = "melatonin"
+name = "Melatonin"
+full_name = "Melatonin (topical)"
+nickname = "The sleep hormone"
+area = "skin"
+heat = "korea"
+heat_note = "Allure Korea's H2 2026 hot keyword"
+hot_since = 2026
+hook = "Melatonin skincare: a night cream that 'sleeps' too?"
+what_it_is = "Melatonin is best known as the body's sleep hormone, but it is also an antioxidant. Korean night creams and ampoules now add it, sometimes from plants."
+origin = "Lab-made or plant-derived ('phyto-melatonin')"
+benefits = [
+  "Antioxidant that may help protect skin",
+  "Supports a rested, healthy-looking complexion",
+  "Fits easily into a night routine",
+]
+best_for = ["Tired-looking skin", "Night routines"]
+when = "PM"
+how_to_use = [
+  "Apply at night after serums",
+  "Smooth a thin layer over face and neck",
+  "Pair with a ceramide or squalane cream",
+]
+pairs_with = ["Squalane", "Ceramides", "Vitamin C"]
+avoid_with = []
+good_to_know = [
+  "Reviews say topical melatonin looks promising but needs more clinical trials.",
+  "Applying it to skin is not the same as taking a melatonin supplement.",
+  "Patch test first, as with any new active.",
+]
+myth = "A melatonin cream will help you fall asleep."
+fact = "On skin it is studied as an antioxidant, not a sleep aid. Research is promising but still early."
+keywords = ["melatonin"]
+examples = [
+  {brand = "MAXCLINIC", product = "Time Return Melatonin Cream"},
+]
+hashtags = ["#melatoninskincare", "#nightcream", "#kbeauty"]
+sources = [
+  "https://www.allurekorea.com/2026/08/05/part-2-2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-%EB%B7%B0%ED%8B%B0-%ED%95%AB-%ED%82%A4%EC%9B%8C%EB%93%9C",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835651",
+  "https://www.dodoskin.com/en-au/products/maxclinic-time-return-melatonin-cream-pump-50g",
+]
+
+[[ingredient]]
+id = "resveratrol"
+name = "Resveratrol"
+full_name = "Resveratrol (plant polyphenol)"
+nickname = "The red-wine antioxidant"
+area = "skin"
+heat = "global"
+heat_note = "'Rivaling vitamin C' (Marie Claire UK)"
+hot_since = 2025
+hook = "Resveratrol: the red-wine antioxidant for skin"
+what_it_is = "Resveratrol is an antioxidant found in grapes, berries and peanuts. Serums use it to help defend skin from daily stress, often with ferulic acid or vitamin C."
+origin = "Grapes, berries and Japanese knotweed; often lab-made"
+benefits = [
+  "Antioxidant that may help protect skin",
+  "Supports a smoother, more even-looking tone",
+  "May help skin feel more hydrated",
+]
+best_for = ["Dull, tired-looking skin", "Early signs of aging"]
+when = "PM"
+how_to_use = [
+  "Apply a few drops at night after toner",
+  "Follow with your usual moisturizer",
+  "Store away from light and heat; use SPF by day",
+]
+pairs_with = ["Vitamin C", "Niacinamide", "NAD+"]
+avoid_with = []
+good_to_know = [
+  "A 2020 review says its skin benefits still lack enough clinical proof.",
+  "Dermatologists note fewer human studies than for retinoids or vitamin C.",
+  "It breaks down in light and air, so packaging matters.",
+]
+myth = "A drop of red wine on your skin gives you resveratrol benefits."
+fact = "Skincare uses stable, purified resveratrol in set amounts. Wine has very little and isn't made for skin."
+keywords = ["resveratrol"]
+examples = [
+  {brand = "The Ordinary", product = "Resveratrol 3% + Ferulic Acid 3%"},
+  {brand = "Caudalie", product = "Resveratrol-lift Instant Firming Serum"},
+]
+hashtags = ["#resveratrol", "#antioxidantskincare", "#skincareingredients"]
+sources = [
+  "https://www.marieclaire.co.uk/beauty/skincare/resveratrol-skincare",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7180429",
+  "https://www.koreanskincarecoach.com/blog/the-new-k-beauty-products-that-could-shape-2027",
+]
+
+[[ingredient]]
+id = "adenosine"
+name = "Adenosine"
+full_name = "Adenosine"
+nickname = "Wrinkle-care staple"
+area = "skin"
+heat = "korea"
+heat_note = "On Korea's wrinkle-care functional list"
+hot_since = 2007
+hook = "Adenosine: the wrinkle-care ingredient in your cream"
+what_it_is = "Adenosine is a molecule found naturally in the body. In Korea it is a listed functional ingredient for wrinkle care, so it is in many creams."
+origin = "Lab-made; also found naturally in the body"
+benefits = [
+  "May help soften the look of fine lines",
+  "Supports smoother-looking skin over time",
+  "Gentle and easy to fit into any routine",
+]
+best_for = ["Early fine lines", "Sensitive skin routines"]
+when = "AM & PM"
+how_to_use = [
+  "Look for it in creams, serums and eye creams",
+  "Apply after toner and lighter serums",
+  "Use daily and give it several weeks; SPF by day",
+]
+pairs_with = ["Niacinamide", "Peptides", "Retinol"]
+avoid_with = []
+good_to_know = [
+  "Korea lists it for wrinkle care at 0.04%, so it hides in many ingredient lists.",
+  "It was tested against placebo on crow's feet (2007), but research is limited.",
+  "Usually a supporting ingredient, so products rarely name it on the front.",
+]
+myth = "If a cream doesn't say 'wrinkle' on the front, it has no wrinkle-care actives."
+fact = "Many Korean creams quietly include adenosine, a listed wrinkle-care ingredient. Check the ingredient list."
+keywords = ["adenosine"]
+examples = []
+hashtags = ["#adenosine", "#koreanskincare", "#kbeauty"]
+sources = [
+  "https://www.mirai-skin.com/blogs/news/korean-skincare-ingredient-adenosine",
+  "https://library.scconline.org/v058n02/48",
+  "https://www.dodoskin.com/en-au/products/maxclinic-time-return-melatonin-cream-pump-50g",
+]
+
+[[ingredient]]
+id = "snow-mushroom"
+name = "Snow mushroom"
+full_name = "Tremella fuciformis extract"
+nickname = "Nature's hyaluronic acid"
+area = "skin"
+heat = "global"
+heat_note = "Called 'nature's hyaluronic acid' (Bustle)"
+hot_since = 2022
+hook = "Snow mushroom: the 'plant hyaluronic acid'?"
+what_it_is = "Snow mushroom (tremella) is a jelly-like fungus. Its sugars (polysaccharides) hold water, so toners and serums use it as a plant-based hydrator."
+origin = "Tremella fuciformis, an edible jelly fungus"
+benefits = [
+  "Helps skin hold on to moisture",
+  "Leaves skin feeling soft and bouncy",
+  "Gentle hydrator that suits most skin types",
+]
+best_for = ["Dry, dehydrated skin", "Dull-looking skin"]
+when = "AM & PM"
+how_to_use = [
+  "Pat into damp skin after cleansing",
+  "Layer a second time if skin feels tight",
+  "Seal with moisturizer; SPF by day",
+]
+pairs_with = ["Hyaluronic acid", "PHA", "Ceramides"]
+avoid_with = []
+good_to_know = [
+  "Moisture data is mostly from lab tests; human skin studies are limited.",
+  "A dermatologist warns some formulas may not suit acne-prone skin.",
+  "It is a hydrator, not an exfoliant or a wrinkle treatment.",
+]
+myth = "Snow mushroom is proven to beat hyaluronic acid."
+fact = "It holds water well in lab tests, but no study shows it beats HA on skin. Both are good hydrators."
+keywords = ["snow mushroom", "tremella"]
+examples = [
+  {brand = "epii", product = "New Skin Toner Snow Mushroom & PHA"},
+]
+hashtags = ["#snowmushroom", "#tremella", "#hydration"]
+sources = [
+  "https://www.bustle.com/beauty/snow-mushroom-skin-benefits",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6696028",
+  "https://www.dodoskin.com/products/epii-new-skin-toner-snow-mushroom-pha-145ml",
+]
+
+[[ingredient]]
+id = "licorice"
+name = "Licorice"
+full_name = "Licorice root extract (Glycyrrhiza)"
+nickname = "Gentle spot fader"
+area = "skin"
+heat = "global"
+heat_note = "US derms' pick for dark spots (Byrdie)"
+hot_since = 2024
+hook = "Licorice root: the gentle dark-spot helper"
+what_it_is = "Licorice root extract comes from the Glycyrrhiza plant. Compounds like glabridin and liquiritin are used in brightening and soothing skincare."
+origin = "Licorice plant roots (Glycyrrhiza species)"
+benefits = [
+  "May help fade the look of dark spots",
+  "Supports a more even-looking skin tone",
+  "Helps skin feel calm and comfortable",
+]
+best_for = ["Dark spots and uneven tone", "Redness-prone skin"]
+when = "AM & PM"
+how_to_use = [
+  "Apply a serum or toner with licorice after cleansing",
+  "Use up to twice daily, as derms suggest",
+  "Always follow with SPF in the morning",
+]
+pairs_with = ["Niacinamide", "Vitamin C", "Alpha arbutin"]
+avoid_with = ["Retinol in the same step"]
+good_to_know = [
+  "Small human studies exist (e.g. melasma, redness); a 2022 review calls for more.",
+  "It may irritate very sensitive skin, so patch test first.",
+  "Results take weeks and depend on daily SPF.",
+]
+myth = "Licorice in skincare is the same as eating licorice candy."
+fact = "Skincare uses purified root compounds like glabridin. Candy has little or none of them."
+keywords = ["licorice", "liquorice"]
+examples = [
+  {brand = "acwell", product = "Licorice pH Balancing Intensive Eye Cream"},
+]
+hashtags = ["#licoriceroot", "#darkspots", "#kbeauty"]
+sources = [
+  "https://www.aol.com/articles/licorice-extract-fade-dark-spots-121500459.html",
+  "https://www.mdpi.com/2079-9284/9/1/7",
+  "https://www.mirai-skin.com/blogs/news/korean-skincare-ingredient-adenosine",
+]
+
+[[ingredient]]
 id = "chamomile"
 name = "Chamomile"
 full_name = "Chamomilla recutita flower extract"

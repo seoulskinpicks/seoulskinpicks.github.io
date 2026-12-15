@@ -562,3 +562,69 @@ id = "hair-ceramide"
 name = "Hair ceramides"
 area = "hair"
 keywords = ["세라마이드 샴푸", "세라마이드 트리트먼트", "세라마이드 헤어 에센스", "손상모 세라마이드"]
+
+[[term]]
+id = "volufiline"
+name = "Volufiline"
+area = "skin"
+keywords = ["볼루필린", "볼루필린 앰플", "볼루필린 크림", "볼루필린 세럼"]
+
+[[term]]
+id = "caviar"
+name = "Caviar"
+area = "skin"
+keywords = ["캐비어 크림", "캐비어 앰플", "캐비어 세럼", "캐비아 크림", "캐비어 PDRN"]
+
+[[term]]
+id = "sulfur"
+name = "Sulfur"
+area = "skin"
+keywords = ["유황 클렌저", "유황 폼클렌징", "설퍼 클렌징폼", "유황 비누", "설퍼 패드"]
+
+[[term]]
+id = "melatonin"
+name = "Melatonin"
+area = "skin"
+keywords = ["멜라토닌 크림", "멜라토닌 앰플", "멜라토닌 화장품", "멜라토닌 세럼"]
+
+[[term]]
+id = "adenosine"
+name = "Adenosine"
+area = "skin"
+keywords = ["아데노신 크림", "아데노신 앰플", "아데노신 세럼", "아데노신 화장품"]
+
+[[term]]
+id = "snow-mushroom"
+name = "Snow mushroom"
+area = "skin"
+keywords = ["백목이버섯 토너", "백목이 크림", "트레멜라 세럼", "스노우 머쉬룸 토너"]
+
+[[term]]
+id = "licorice"
+name = "Licorice"
+area = "skin"
+keywords = ["감초 토너", "감초 크림", "감초 세럼", "감초 앰플", "리코리스 토너"]
+
+[[term]]
+id = "beer-yeast"
+name = "Beer yeast"
+area = "hair"
+keywords = ["맥주효모 샴푸", "맥주 효모 샴푸", "맥주효모 트리트먼트", "맥주효모 두피"]
+
+[[term]]
+id = "scalp-niacinamide"
+name = "Scalp niacinamide"
+area = "hair"
+keywords = ["나이아신아마이드 두피", "나이아신아마이드 샴푸", "나이아신아마이드 두피앰플", "두피 나이아신아마이드"]
+
+[[term]]
+id = "castor-oil"
+name = "Castor oil"
+area = "hair"
+keywords = ["캐스터오일 헤어", "피마자유 헤어", "피마자 오일 머리", "캐스터오일 두피"]
+
+[[term]]
+id = "resveratrol"
+name = "Resveratrol"
+area = "skin"
+keywords = ["레스베라트롤 세럼", "레스베라트롤 크림", "레스베라트롤 앰플", "레스베라트롤 화장품"]

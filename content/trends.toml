@@ -317,6 +317,42 @@ sources = [
 ]
 
 [[versus]]
+id = "rising-2026-12-15"
+year = 2026
+topic = "Rising this month"
+title = "Rising in Seoul vs. selling abroad"
+subtitle = "Mid-Dec 2026: Naver searches vs. global carts"
+korea = [
+  {name = "Ectoin", why = "Naver searches up 135% in one week (Dec 7-13, 2026)"},
+  {name = "Hair vinegar", why = "Naver searches up 55% in one week (Dec 2026)"},
+  {name = "PDRN", why = "Up 52% and still the #1 tracked ingredient on Naver"},
+  {name = "LPP protein", why = "Naver searches up 40% in one week (Dec 2026)"},
+  {name = "Galactomyces", why = "Naver searches up 21% in one week (Dec 2026)"},
+]
+global = [
+  {name = "Madecassoside", why = "Centellian24 Madeca Cream: #1 OY Global skincare"},
+  {name = "Retinal", why = "celimax Retinal Shot booster: #2 OY Global skincare"},
+  {name = "PDRN", why = "Anua PDRN capsule serum: #3 OY Global skincare (Dec)"},
+  {name = "Hyaluronic acid", why = "Torriden Dive In HA serum: #4 OY Global skincare"},
+  {name = "Ceramides", why = "Illiyoon ceramide cream: 100,000+ units in Nov (WWD)"},
+]
+both = ["PDRN"]
+next = [
+  {name = "Camellia flavonoids", why = "Amorepacific's autophagy study in older skin (Nov)"},
+  {name = "Flaxseed sugars", why = "BASF's Lincare: post-laser barrier care (Oct 2026)"},
+  {name = "Rice germ oleate", why = "A Korean silicone alternative heading for INCI listing"},
+]
+basis = "Naver search data (week of Dec 7, 2026), Olive Young Global bestseller ranks (Dec 14, 2026) and Amazon Black Friday 2026 data as reported by the press"
+sources = [
+  "https://wisevoter.com/world/2026/12/03/medicube-tops-amazon-black-friday-beauty-bestsellers",
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA240423317",
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA260339051",
+  "https://www.apgroup.com/int/ko/news/2026-11-11-1.html",
+  "https://www.basf.com/global/en/media/news-releases/2026/10/p-26-176.html",
+  "https://cosmorning.com/news/article.html?no=53875",
+]
+
+[[versus]]
 id = "ingredients-2026-12"
 year = 2026
 topic = "Ingredients"
