@@ -17706,6 +17706,1276 @@
       "permalink": "https://www.instagram.com/reel/DhTY6d1N0uN/",
       "card_skipped": true,
       "published_at": "2026-12-24T04:34+09:00"
+    },
+    {
+      "number": 150,
+      "date": "2026-12-24",
+      "source": "weekly",
+      "key": "wk-2026-12-20",
+      "brand": "",
+      "name": "This week in K-beauty (Dec 14–20)",
+      "link": "https://global.oliveyoung.com/product/detail?prdtNo=GA261044558",
+      "links": {},
+      "products": [
+        {
+          "brand": "belif",
+          "name": "The True Cream Moisturizing Bomb 31ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA261044558"
+          }
+        },
+        {
+          "brand": "AESTURA",
+          "name": "Atobarrier 365 Cream 80ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA240121573"
+          }
+        },
+        {
+          "brand": "celimax",
+          "name": "The Vita A Retinal Shot Tightening Booster 15ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA260339051"
+          }
+        },
+        {
+          "brand": "Anua",
+          "name": "PDRN Hyaluronic Acid Hydrating Capsule Mist 100ml Double Pack",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA260237304"
+          }
+        },
+        {
+          "brand": "Torriden",
+          "name": "★2026 AWARDS★ Torriden Dive In Low Molecular Hyaluronic Acid Serum 50ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145063"
+          }
+        },
+        {
+          "brand": "Anua",
+          "name": "PDRN Hyaluronic Capsule 100 Serum",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA260439734"
+          }
+        },
+        {
+          "brand": "Centellian24",
+          "name": "Madeca Cream Time Reverse 50ml Double Pack",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA240423317"
+          }
+        },
+        {
+          "brand": "beplain",
+          "name": "★2026 AWARDS★ beplain Mung Bean pH-Balanced Cleansing Foam 160ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA261044849"
+          }
+        },
+        {
+          "brand": "Dr. Althea",
+          "name": "345 Relief Cream 50ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA260136559"
+          }
+        },
+        {
+          "brand": "S.NATURE",
+          "name": "Aqua Squalane Moisturizing Cream 60ml",
+          "links": {
+            "oliveyoung": "https://global.oliveyoung.com/product/detail?prdtNo=GA231121124"
+          }
+        }
+      ],
+      "weekly": {
+        "week_start": "2026-12-14",
+        "week_end": "2026-12-20",
+        "made": "2026-12-21",
+        "korea": [
+          {
+            "id": "niacinamide",
+            "name": "Niacinamide",
+            "area": "skin",
+            "level": 1.2850812970198193,
+            "this_week": 122.16,
+            "last_week": 132.91,
+            "change": -8,
+            "index": 100
+          },
+          {
+            "id": "pdrn",
+            "name": "PDRN",
+            "area": "skin",
+            "level": 1.0,
+            "this_week": 95.06,
+            "last_week": 205.21,
+            "change": -54,
+            "index": 78
+          },
+          {
+            "id": "jojoba",
+            "name": "Jojoba",
+            "area": "skin",
+            "level": 0.5689729918862358,
+            "this_week": 54.08,
+            "last_week": 50.08,
+            "change": 8,
+            "index": 44
+          },
+          {
+            "id": "snail-mucin",
+            "name": "Snail mucin",
+            "area": "skin",
+            "level": 0.49091886877545776,
+            "this_week": 46.67,
+            "last_week": 48.46,
+            "change": -4,
+            "index": 38
+          },
+          {
+            "id": "azulene",
+            "name": "Azulene",
+            "area": "skin",
+            "level": 0.43848632278383737,
+            "this_week": 41.68,
+            "last_week": 42.59,
+            "change": -2,
+            "index": 34
+          },
+          {
+            "id": "birch-juice",
+            "name": "Birch juice",
+            "area": "skin",
+            "level": 0.4145944448693358,
+            "this_week": 39.41,
+            "last_week": 32.44,
+            "change": 21,
+            "index": 32
+          },
+          {
+            "id": "salicylic-acid",
+            "name": "Scalp scaling",
+            "area": "hair",
+            "level": 0.3758918728648993,
+            "this_week": 35.73,
+            "last_week": 36.89,
+            "change": -3,
+            "index": 29
+          },
+          {
+            "id": "collagen",
+            "name": "Collagen",
+            "area": "skin",
+            "level": 0.2917835921377271,
+            "this_week": 27.74,
+            "last_week": 27.75,
+            "change": 0,
+            "index": 23
+          },
+          {
+            "id": "hyaluronic-acid",
+            "name": "Hyaluronic acid",
+            "area": "skin",
+            "level": 0.2932972104418623,
+            "this_week": 27.88,
+            "last_week": 67.75,
+            "change": -59,
+            "index": 23
+          },
+          {
+            "id": "ceramides",
+            "name": "Ceramides",
+            "area": "skin",
+            "level": 0.28972956118219184,
+            "this_week": 27.54,
+            "last_week": 26.52,
+            "change": 4,
+            "index": 23
+          },
+          {
+            "id": "spicule",
+            "name": "Spicules",
+            "area": "skin",
+            "level": 0.27913486425353884,
+            "this_week": 26.53,
+            "last_week": 28.24,
+            "change": -6,
+            "index": 22
+          },
+          {
+            "id": "txa",
+            "name": "TXA",
+            "area": "skin",
+            "level": 0.2822699309119719,
+            "this_week": 26.83,
+            "last_week": 32.56,
+            "change": -18,
+            "index": 22
+          },
+          {
+            "id": "centella",
+            "name": "Centella",
+            "area": "skin",
+            "level": 0.28735098807567966,
+            "this_week": 27.31,
+            "last_week": 30.32,
+            "change": -10,
+            "index": 22
+          },
+          {
+            "id": "urea",
+            "name": "Urea",
+            "area": "skin",
+            "level": 0.2665943872197089,
+            "this_week": 25.34,
+            "last_week": 23.57,
+            "change": 7,
+            "index": 21
+          },
+          {
+            "id": "nmn",
+            "name": "NMN",
+            "area": "skin",
+            "level": 0.2538376188852603,
+            "this_week": 24.13,
+            "last_week": 37.04,
+            "change": -35,
+            "index": 20
+          },
+          {
+            "id": "retinal",
+            "name": "Retinal",
+            "area": "skin",
+            "level": 0.22194548764904087,
+            "this_week": 21.1,
+            "last_week": 23.28,
+            "change": -9,
+            "index": 17
+          },
+          {
+            "id": "jobs-tears",
+            "name": "Job's tears",
+            "area": "skin",
+            "level": 0.18810789190779134,
+            "this_week": 17.88,
+            "last_week": 20.53,
+            "change": -13,
+            "index": 15
+          },
+          {
+            "id": "beer-yeast",
+            "name": "Beer yeast",
+            "area": "hair",
+            "level": 0.19545916612760408,
+            "this_week": 18.58,
+            "last_week": 19.34,
+            "change": -4,
+            "index": 15
+          },
+          {
+            "id": "argan-oil",
+            "name": "Argan oil",
+            "area": "hair",
+            "level": 0.17967537158498287,
+            "this_week": 17.08,
+            "last_week": 18.67,
+            "change": -9,
+            "index": 14
+          },
+          {
+            "id": "carrot",
+            "name": "Carrot",
+            "area": "skin",
+            "level": 0.17513483227272397,
+            "this_week": 16.65,
+            "last_week": 9.12,
+            "change": 83,
+            "index": 14
+          },
+          {
+            "id": "lpp-protein",
+            "name": "LPP protein",
+            "area": "hair",
+            "level": 0.13643215506823855,
+            "this_week": 12.97,
+            "last_week": 15.87,
+            "change": -18,
+            "index": 11
+          },
+          {
+            "id": "vitamin-c",
+            "name": "Vitamin C",
+            "area": "skin",
+            "level": 0.12810788559578837,
+            "this_week": 12.18,
+            "last_week": 26.38,
+            "change": -54,
+            "index": 10
+          },
+          {
+            "id": "panthenol",
+            "name": "Panthenol",
+            "area": "skin",
+            "level": 0.1278916994952186,
+            "this_week": 12.16,
+            "last_week": 26.61,
+            "change": -54,
+            "index": 10
+          },
+          {
+            "id": "hair-vinegar",
+            "name": "Hair vinegar",
+            "area": "hair",
+            "level": 0.13048614310215378,
+            "this_week": 12.4,
+            "last_week": 10.02,
+            "change": 24,
+            "index": 10
+          },
+          {
+            "id": "retinol",
+            "name": "Retinol",
+            "area": "skin",
+            "level": 0.11589152991273971,
+            "this_week": 11.02,
+            "last_week": 24.82,
+            "change": -56,
+            "index": 9
+          },
+          {
+            "id": "azelaic-acid",
+            "name": "Azelaic acid",
+            "area": "skin",
+            "level": 0.1119996541022391,
+            "this_week": 10.65,
+            "last_week": 11.03,
+            "change": -3,
+            "index": 9
+          },
+          {
+            "id": "egf",
+            "name": "EGF",
+            "area": "skin",
+            "level": 0.11643204776418863,
+            "this_week": 11.07,
+            "last_week": 9.52,
+            "change": 16,
+            "index": 9
+          },
+          {
+            "id": "caffeine",
+            "name": "Caffeine",
+            "area": "hair",
+            "level": 0.09870226271629261,
+            "this_week": 9.38,
+            "last_week": 10.02,
+            "change": -6,
+            "index": 8
+          },
+          {
+            "id": "mung-bean",
+            "name": "Mung bean",
+            "area": "skin",
+            "level": 0.0930808981012338,
+            "this_week": 8.85,
+            "last_week": 9.82,
+            "change": -10,
+            "index": 7
+          },
+          {
+            "id": "aloe",
+            "name": "Aloe",
+            "area": "skin",
+            "level": 0.08021598411647582,
+            "this_week": 7.63,
+            "last_week": 18.67,
+            "change": -59,
+            "index": 6
+          },
+          {
+            "id": "sea-grape",
+            "name": "Sea grape",
+            "area": "skin",
+            "level": 0.07340512254806301,
+            "this_week": 6.98,
+            "last_week": 6.19,
+            "change": 13,
+            "index": 6
+          },
+          {
+            "id": "camellia",
+            "name": "Camellia",
+            "area": "skin",
+            "level": 0.064540230024115,
+            "this_week": 6.13,
+            "last_week": 5.92,
+            "change": 4,
+            "index": 5
+          },
+          {
+            "id": "exosome",
+            "name": "Exosomes",
+            "area": "skin",
+            "level": 0.04799962632942617,
+            "this_week": 4.56,
+            "last_week": 5.44,
+            "change": -16,
+            "index": 4
+          },
+          {
+            "id": "peptide",
+            "name": "Peptides",
+            "area": "skin",
+            "level": 0.048972726782112494,
+            "this_week": 4.66,
+            "last_week": 8.24,
+            "change": -44,
+            "index": 4
+          },
+          {
+            "id": "bakuchiol",
+            "name": "Bakuchiol",
+            "area": "skin",
+            "level": 0.05308089389323184,
+            "this_week": 5.05,
+            "last_week": 10.86,
+            "change": -54,
+            "index": 4
+          },
+          {
+            "id": "squalane",
+            "name": "Squalane",
+            "area": "skin",
+            "level": 0.05610770970130655,
+            "this_week": 5.33,
+            "last_week": 5.65,
+            "change": -6,
+            "index": 4
+          },
+          {
+            "id": "heartleaf",
+            "name": "Heartleaf",
+            "area": "skin",
+            "level": 0.03481059099388693,
+            "this_week": 3.31,
+            "last_week": 4.04,
+            "change": -18,
+            "index": 3
+          },
+          {
+            "id": "mugwort",
+            "name": "Mugwort",
+            "area": "skin",
+            "level": 0.03772926115165229,
+            "this_week": 3.59,
+            "last_week": 2.41,
+            "change": 49,
+            "index": 3
+          },
+          {
+            "id": "dexpanthenol",
+            "name": "Panthenol (B5)",
+            "area": "hair",
+            "level": 0.042486302164627766,
+            "this_week": 4.04,
+            "last_week": 8.27,
+            "change": -51,
+            "index": 3
+          },
+          {
+            "id": "ectoin",
+            "name": "Ectoin",
+            "area": "skin",
+            "level": 0.033729344890891244,
+            "this_week": 3.21,
+            "last_week": 7.98,
+            "change": -60,
+            "index": 3
+          },
+          {
+            "id": "sulfur",
+            "name": "Sulfur",
+            "area": "skin",
+            "level": 0.03243201788737472,
+            "this_week": 3.08,
+            "last_week": 3.42,
+            "change": -10,
+            "index": 3
+          },
+          {
+            "id": "copper-peptide",
+            "name": "Copper peptide",
+            "area": "skin",
+            "level": 0.02335114966295482,
+            "this_week": 2.22,
+            "last_week": 4.17,
+            "change": -47,
+            "index": 2
+          },
+          {
+            "id": "glutathione",
+            "name": "Glutathione",
+            "area": "skin",
+            "level": 0.019999686503854162,
+            "this_week": 1.9,
+            "last_week": 2.06,
+            "change": -8,
+            "index": 2
+          },
+          {
+            "id": "galactomyces",
+            "name": "Galactomyces",
+            "area": "skin",
+            "level": 0.026053738920199344,
+            "this_week": 2.48,
+            "last_week": 3.1,
+            "change": -20,
+            "index": 2
+          },
+          {
+            "id": "menthol",
+            "name": "Menthol",
+            "area": "hair",
+            "level": 0.023999707964664146,
+            "this_week": 2.28,
+            "last_week": 2.78,
+            "change": -18,
+            "index": 2
+          },
+          {
+            "id": "biotin",
+            "name": "Biotin",
+            "area": "hair",
+            "level": 0.03016190603131869,
+            "this_week": 2.87,
+            "last_week": 1.9,
+            "change": 51,
+            "index": 2
+          },
+          {
+            "id": "black-bean",
+            "name": "Black bean",
+            "area": "hair",
+            "level": 0.025513115868701506,
+            "this_week": 2.43,
+            "last_week": 2.9,
+            "change": -16,
+            "index": 2
+          },
+          {
+            "id": "tea-tree",
+            "name": "Tea tree",
+            "area": "hair",
+            "level": 0.028432206826662615,
+            "this_week": 2.7,
+            "last_week": 2.72,
+            "change": -1,
+            "index": 2
+          },
+          {
+            "id": "bha",
+            "name": "BHA",
+            "area": "skin",
+            "level": 0.021621450458298754,
+            "this_week": 2.06,
+            "last_week": 2.45,
+            "change": -16,
+            "index": 2
+          },
+          {
+            "id": "melatonin",
+            "name": "Melatonin",
+            "area": "skin",
+            "level": 0.02443218536585263,
+            "this_week": 2.32,
+            "last_week": 2.85,
+            "change": -18,
+            "index": 2
+          },
+          {
+            "id": "adenosine",
+            "name": "Adenosine",
+            "area": "skin",
+            "level": 0.019891540853544807,
+            "this_week": 1.89,
+            "last_week": 3.15,
+            "change": -40,
+            "index": 2
+          },
+          {
+            "id": "propolis",
+            "name": "Propolis",
+            "area": "skin",
+            "level": 0.009296949124940732,
+            "this_week": 0.88,
+            "last_week": 1.88,
+            "change": -53,
+            "index": 1
+          },
+          {
+            "id": "pdrn-scalp",
+            "name": "PDRN scalp care",
+            "area": "hair",
+            "level": 0.015351001541285917,
+            "this_week": 1.46,
+            "last_week": 1.64,
+            "change": -11,
+            "index": 1
+          },
+          {
+            "id": "scalp-exosome",
+            "name": "Scalp exosomes",
+            "area": "hair",
+            "level": 0.010161903927317707,
+            "this_week": 0.97,
+            "last_week": 0.38,
+            "change": 154,
+            "index": 1
+          },
+          {
+            "id": "keratin",
+            "name": "Keratin",
+            "area": "hair",
+            "level": 0.01632399679392331,
+            "this_week": 1.55,
+            "last_week": 1.96,
+            "change": -21,
+            "index": 1
+          },
+          {
+            "id": "pdlla",
+            "name": "PDLLA",
+            "area": "skin",
+            "level": 0.00940498957520115,
+            "this_week": 0.89,
+            "last_week": 0.88,
+            "change": 1,
+            "index": 1
+          },
+          {
+            "id": "madecassoside",
+            "name": "Madecassoside",
+            "area": "skin",
+            "level": 0.013513367086418369,
+            "this_week": 1.28,
+            "last_week": 1.23,
+            "change": 4,
+            "index": 1
+          },
+          {
+            "id": "silk-protein",
+            "name": "Silk protein",
+            "area": "hair",
+            "level": 0.011567166181045706,
+            "this_week": 1.1,
+            "last_week": 1.27,
+            "change": -14,
+            "index": 1
+          },
+          {
+            "id": "ginger",
+            "name": "Ginger",
+            "area": "hair",
+            "level": 0.013296970585750717,
+            "this_week": 1.26,
+            "last_week": 1.32,
+            "change": -4,
+            "index": 1
+          },
+          {
+            "id": "caviar",
+            "name": "Caviar",
+            "area": "skin",
+            "level": 0.011567271381094648,
+            "this_week": 1.1,
+            "last_week": 1.12,
+            "change": -2,
+            "index": 1
+          },
+          {
+            "id": "bdrn",
+            "name": "BDRN",
+            "area": "skin",
+            "level": 0.0005405178514489046,
+            "this_week": 0.05,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "pn",
+            "name": "PN",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "nad",
+            "name": "NAD+",
+            "area": "skin",
+            "level": 0.005297032864179689,
+            "this_week": 0.5,
+            "last_week": 0.38,
+            "change": 32,
+            "index": 0
+          },
+          {
+            "id": "rice",
+            "name": "Rice",
+            "area": "skin",
+            "level": 0.005621469815107759,
+            "this_week": 0.53,
+            "last_week": 1.36,
+            "change": -61,
+            "index": 0
+          },
+          {
+            "id": "beta-glucan",
+            "name": "Beta-glucan",
+            "area": "skin",
+            "level": 0.0005405178514489046,
+            "this_week": 0.05,
+            "last_week": 0.07,
+            "change": -29,
+            "index": 0
+          },
+          {
+            "id": "green-tea",
+            "name": "Green tea",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0.82,
+            "change": -100,
+            "index": 0
+          },
+          {
+            "id": "rosemary",
+            "name": "Rosemary",
+            "area": "hair",
+            "level": 0.0043241428115912365,
+            "this_week": 0.41,
+            "last_week": 0.62,
+            "change": -33,
+            "index": 0
+          },
+          {
+            "id": "rice-water",
+            "name": "Rice water",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "scalp-peptides",
+            "name": "Peptides (scalp)",
+            "area": "hair",
+            "level": 0.0005405178514489046,
+            "this_week": 0.05,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "ginseng",
+            "name": "Ginseng",
+            "area": "hair",
+            "level": 0.0005405178514489046,
+            "this_week": 0.05,
+            "last_week": 0.21,
+            "change": -75,
+            "index": 0
+          },
+          {
+            "id": "probiotics",
+            "name": "Probiotics",
+            "area": "hair",
+            "level": 0.000648558301709322,
+            "this_week": 0.06,
+            "last_week": 0.2,
+            "change": -68,
+            "index": 0
+          },
+          {
+            "id": "alpha-arbutin",
+            "name": "Alpha arbutin",
+            "area": "skin",
+            "level": 0.0035674388595725577,
+            "this_week": 0.34,
+            "last_week": 0.5,
+            "change": -33,
+            "index": 0
+          },
+          {
+            "id": "bond-building",
+            "name": "Bond-building",
+            "area": "hair",
+            "level": 0.000648558301709322,
+            "this_week": 0.06,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "black-rice",
+            "name": "Black rice",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "zinc",
+            "name": "Zinc",
+            "area": "skin",
+            "level": 0.0018376344548675485,
+            "this_week": 0.17,
+            "last_week": 0.27,
+            "change": -35,
+            "index": 0
+          },
+          {
+            "id": "hypochlorous-acid",
+            "name": "Hypochlorous",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "kojic-acid",
+            "name": "Kojic acid",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "calcium",
+            "name": "Calcium",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "pha",
+            "name": "PHA",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "quercetin",
+            "name": "Quercetin",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "bifida",
+            "name": "Bifida ferment",
+            "area": "skin",
+            "level": 0.0027023788571466445,
+            "this_week": 0.26,
+            "last_week": 0.24,
+            "change": 9,
+            "index": 0
+          },
+          {
+            "id": "ginseng-skin",
+            "name": "Ginseng",
+            "area": "skin",
+            "level": 0.0005405178514489046,
+            "this_week": 0.05,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "amino-acids",
+            "name": "Amino acids",
+            "area": "hair",
+            "level": 0.002594338406886227,
+            "this_week": 0.25,
+            "last_week": 0.11,
+            "change": 118,
+            "index": 0
+          },
+          {
+            "id": "sea-salt",
+            "name": "Sea salt",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "aha",
+            "name": "AHA",
+            "area": "skin",
+            "level": 0.000648558301709322,
+            "this_week": 0.06,
+            "last_week": 0.27,
+            "change": -77,
+            "index": 0
+          },
+          {
+            "id": "yuja",
+            "name": "Yuja",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "mandelic-acid",
+            "name": "Mandelic acid",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "honey",
+            "name": "Honey",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0.08,
+            "change": -100,
+            "index": 0
+          },
+          {
+            "id": "jericho-rose",
+            "name": "Jericho rose",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "scalp-cica",
+            "name": "Cica scalp care",
+            "area": "hair",
+            "level": 0.005405178514489045,
+            "this_week": 0.51,
+            "last_week": 0.64,
+            "change": -19,
+            "index": 0
+          },
+          {
+            "id": "hair-hyaluronic",
+            "name": "Hyaluronic hair",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0.05,
+            "change": -100,
+            "index": 0
+          },
+          {
+            "id": "pga",
+            "name": "PGA",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "white-truffle",
+            "name": "White truffle",
+            "area": "skin",
+            "level": 0.0007567039520186785,
+            "this_week": 0.07,
+            "last_week": 0.11,
+            "change": -36,
+            "index": 0
+          },
+          {
+            "id": "astaxanthin",
+            "name": "Astaxanthin",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "turmeric",
+            "name": "Turmeric",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "chamomile",
+            "name": "Chamomile",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "milk-thistle",
+            "name": "Milk thistle",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "hair-ceramide",
+            "name": "Hair ceramides",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "volufiline",
+            "name": "Volufiline",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "snow-mushroom",
+            "name": "Snow mushroom",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "licorice",
+            "name": "Licorice",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "scalp-niacinamide",
+            "name": "Scalp niacinamide",
+            "area": "hair",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          },
+          {
+            "id": "castor-oil",
+            "name": "Castor oil",
+            "area": "hair",
+            "level": 0.0011890761531582266,
+            "this_week": 0.11,
+            "last_week": 0.11,
+            "change": 0,
+            "index": 0
+          },
+          {
+            "id": "resveratrol",
+            "name": "Resveratrol",
+            "area": "skin",
+            "level": 0.0,
+            "this_week": 0,
+            "last_week": 0,
+            "change": null,
+            "index": 0
+          }
+        ],
+        "products": [
+          {
+            "brand": "belif",
+            "product": "The True Cream Moisturizing Bomb 31ml",
+            "prdt_no": "GA261044558",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA261044558",
+            "rank": 1,
+            "prev_rank": null,
+            "store_rating": 4.5,
+            "review_count": 2,
+            "list": "Skincare"
+          },
+          {
+            "brand": "AESTURA",
+            "product": "Atobarrier 365 Cream 80ml",
+            "prdt_no": "GA240121573",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA240121573",
+            "rank": 2,
+            "prev_rank": 7,
+            "store_rating": 4.9,
+            "review_count": 1455,
+            "list": "Skincare"
+          },
+          {
+            "brand": "celimax",
+            "product": "The Vita A Retinal Shot Tightening Booster 15ml",
+            "prdt_no": "GA260339051",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260339051",
+            "rank": 3,
+            "prev_rank": 2,
+            "store_rating": 4.7,
+            "review_count": 1964,
+            "list": "Skincare"
+          },
+          {
+            "brand": "Anua",
+            "product": "PDRN Hyaluronic Acid Hydrating Capsule Mist 100ml Double Pack",
+            "prdt_no": "GA260237304",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260237304",
+            "rank": 4,
+            "prev_rank": 10,
+            "store_rating": 4.8,
+            "review_count": 1021,
+            "list": "Skincare"
+          },
+          {
+            "brand": "Torriden",
+            "product": "★2026 AWARDS★ Torriden Dive In Low Molecular Hyaluronic Acid Serum 50ml",
+            "prdt_no": "GA261145063",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145063",
+            "rank": 5,
+            "prev_rank": 4,
+            "store_rating": 4.9,
+            "review_count": 104,
+            "list": "Skincare"
+          },
+          {
+            "brand": "Anua",
+            "product": "PDRN Hyaluronic Capsule 100 Serum",
+            "prdt_no": "GA260439734",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260439734",
+            "rank": 6,
+            "prev_rank": 3,
+            "store_rating": 4.8,
+            "review_count": 739,
+            "list": "Skincare"
+          },
+          {
+            "brand": "Centellian24",
+            "product": "Madeca Cream Time Reverse 50ml Double Pack",
+            "prdt_no": "GA240423317",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA240423317",
+            "rank": 7,
+            "prev_rank": 1,
+            "store_rating": 4.8,
+            "review_count": 2704,
+            "list": "Skincare"
+          },
+          {
+            "brand": "beplain",
+            "product": "★2026 AWARDS★ beplain Mung Bean pH-Balanced Cleansing Foam 160ml",
+            "prdt_no": "GA261044849",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA261044849",
+            "rank": 8,
+            "prev_rank": 5,
+            "store_rating": 4.8,
+            "review_count": 190,
+            "list": "Skincare"
+          },
+          {
+            "brand": "Dr. Althea",
+            "product": "345 Relief Cream 50ml",
+            "prdt_no": "GA260136559",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260136559",
+            "rank": 9,
+            "prev_rank": 8,
+            "store_rating": 4.8,
+            "review_count": 2117,
+            "list": "Skincare"
+          },
+          {
+            "brand": "S.NATURE",
+            "product": "Aqua Squalane Moisturizing Cream 60ml",
+            "prdt_no": "GA231121124",
+            "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA231121124",
+            "rank": 10,
+            "prev_rank": 13,
+            "store_rating": 4.8,
+            "review_count": 2172,
+            "list": "Skincare"
+          }
+        ],
+        "spotlight": {
+          "id": "carrot",
+          "name": "Carrot",
+          "change": 83,
+          "what_it_is": "Carrot extract and carrot seed oil bring plant antioxidants like beta-carotene. K-beauty uses them in calming toner pads, creams and oils.",
+          "benefits": [
+            "Helps skin feel calm and comfortable",
+            "Gives a light layer of moisture"
+          ],
+          "more": "Full guide coming in our Ingredient 101 series"
+        }
+      },
+      "category": "weekly",
+      "folder": "150",
+      "slides": 5,
+      "caption": "This week in K-beauty: Dec 14–20 📈\nWhat Korea searched and what K-beauty fans abroad bought, last week.\n\n🇰🇷 Most-searched skincare & hair ingredients in Korea (Naver search, top = 100)\n1. Niacinamide · 100 (-8% vs last week)\n2. PDRN · 78 (-54% vs last week)\n3. Jojoba · 44 (+8% vs last week)\n4. Snail mucin · 38 (-4% vs last week)\n5. Azulene · 34 (-2% vs last week)\n6. Birch juice · 32 (+21% vs last week)\n7. Scalp scaling · 29 (-3% vs last week)\n8. Collagen · 23 (no change)\n9. Hyaluronic acid · 23 (-59% vs last week)\n10. Ceramides · 23 (+4% vs last week)\n\n🛍 Top bestsellers on Olive Young Global (link in bio → tap No.150)\n1. belif The True Cream Moisturizing Bomb 31ml (new)\n2. AESTURA Atobarrier 365 Cream 80ml (▲5)\n3. celimax The Vita A Retinal Shot Tightening Booster 15ml (▼1)\n4. Anua PDRN Hyaluronic Acid Hydrating Capsule Mist 100ml Double Pack (▲6)\n5. Torriden ★2026 AWARDS★ Torriden Dive In Low Molecular Hyaluronic Acid Serum 50ml (▼1)\n6. Anua PDRN Hyaluronic Capsule 100 Serum (▼3)\n7. Centellian24 Madeca Cream Time Reverse 50ml Double Pack (▼6)\n8. beplain ★2026 AWARDS★ beplain Mung Bean pH-Balanced Cleansing Foam 160ml (▼3)\n9. Dr. Althea 345 Relief Cream 50ml (▼1)\n10. S.NATURE Aqua Squalane Moisturizing Cream 60ml (▲3)\n\nWhich one are you trying next? Tell me below 👇\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\n🛍 Shop: link in bio → tap No.150\n.\n#kbeautytrends #kbeauty #oliveyoungglobal #koreanskincare",
+      "hook": "This week in K-beauty: Dec 14–20",
+      "bullets": [
+        "Most searched in Korea: Niacinamide",
+        "#1 on Olive Young Global: belif The True Cream Moisturizing Bomb 31ml"
+      ],
+      "status": "published",
+      "story": {
+        "image": "stories/150.jpg",
+        "status": "published",
+        "media_id": "17983373229148629"
+      },
+      "ig_media_id": "18116481020219746",
+      "permalink": "https://www.instagram.com/p/DhUgA72EVuk/",
+      "published_at": "2026-12-24T14:55+09:00"
     }
   ],
   "tool_history": [
