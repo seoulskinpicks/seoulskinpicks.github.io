@@ -964,6 +964,17 @@
     "views": 34
    },
    "media_count": 186
+  },
+  "2026-12-27": {
+   "followers": 4,
+   "last_7_days": {
+    "accounts_engaged": 0,
+    "profile_links_taps": 0,
+    "reach": 23,
+    "total_interactions": 0,
+    "views": 30
+   },
+   "media_count": 188
   }
  },
  "media": {
@@ -1372,6 +1383,16 @@
      "views": 31
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1859,
+     "likes": 0,
+     "reach": 30,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 31
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1859,
      "likes": 0,
@@ -2180,6 +2201,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 4
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 867,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 4
     }
    },
    "number": 125,
@@ -2350,6 +2381,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 690,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 127,
@@ -2422,6 +2463,16 @@
      "views": 5
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 935,
+     "likes": 0,
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 935,
      "likes": 0,
@@ -2983,6 +3034,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 110,
@@ -3175,6 +3235,16 @@
      "views": 2
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1262,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1262,
      "likes": 0,
@@ -3901,6 +3971,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -5644,6 +5723,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 1
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 590,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 1
     }
    },
    "number": 147,
@@ -6690,6 +6779,25 @@
    "posted": "2026-11-02",
    "ts": "2026-11-02T22:19:00+0000",
    "type": "reel"
+  },
+  "17916989661583725": {
+   "head": "Scalp care is the new skincare (under $2) ✨\n#ad | 🛍 Shop: link in bio ",
+   "history": {
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    }
+   },
+   "number": 154,
+   "permalink": "https://www.instagram.com/p/DhZoD7XjqRT/",
+   "posted": "2026-12-26",
+   "ts": "2026-12-26T05:41:56+0000",
+   "type": "carousel"
   },
   "17920047336466920": {
    "head": "NAD+: the 'longevity' buzzword, in a bottle 🧪\nIngredient 101 · NAD+ (N",
@@ -8290,6 +8398,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 148,
@@ -8310,6 +8427,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 750,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 153,
@@ -8542,6 +8669,16 @@
      "views": 2
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1291,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1291,
      "likes": 0,
@@ -10169,6 +10306,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 108,
@@ -10935,6 +11081,16 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 0,
      "likes": 0,
@@ -11928,6 +12084,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 30
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1244,
+     "likes": 0,
+     "reach": 26,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 30
     }
    },
    "number": 129,
@@ -12669,6 +12835,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 11
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2281,
+     "likes": 0,
+     "reach": 9,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 11
     }
    },
    "number": 121,
@@ -13036,6 +13212,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -13415,6 +13600,16 @@
      "views": 8
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1524,
+     "likes": 0,
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 8
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1524,
      "likes": 0,
@@ -14580,6 +14775,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 12
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 571,
+     "likes": 0,
+     "reach": 13,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 12
     }
    },
    "number": 134,
@@ -15113,6 +15318,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 118,
@@ -15224,6 +15438,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -15856,6 +16079,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 958,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 139,
@@ -15922,6 +16155,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -16221,6 +16463,16 @@
      "views": 3
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1460,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1460,
      "likes": 0,
@@ -16539,6 +16791,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -20123,6 +20384,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 145,
@@ -22182,6 +22453,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 112,
@@ -22800,6 +23080,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 150,
@@ -23001,6 +23290,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -24272,6 +24570,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -25786,6 +26093,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 114,
@@ -26068,6 +26385,16 @@
      "views": 3
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2384,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 2384,
      "likes": 0,
@@ -28257,6 +28584,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 974,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 111,
@@ -29045,6 +29382,26 @@
    "ts": "2026-10-15T04:27:20+0000",
    "type": "carousel"
   },
+  "18135971776840955": {
+   "head": "Japan's K-beauty picks as 2026 wraps up 🇯🇵\nJapan Spotlight · December ",
+   "history": {
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1510,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 1
+    }
+   },
+   "number": 155,
+   "permalink": "https://www.instagram.com/reel/Dha8pvCKv45/",
+   "posted": "2026-12-26",
+   "ts": "2026-12-26T18:01:25+0000",
+   "type": "reel"
+  },
   "18136119971503764": {
    "head": "Keratin shampoo vs. salon keratin: not the same thing 💇‍♀️\nHair & scal",
    "history": {
@@ -29619,6 +29976,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 13
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2183,
+     "likes": 0,
+     "reach": 13,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 13
     }
    },
    "number": 149,
@@ -30136,6 +30503,15 @@
    "head": "Beer yeast shampoo: why Korea is pouring it on 💇‍♀️\nHair & scalp 101 ·",
    "history": {
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -31481,6 +31857,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 120,
@@ -31646,6 +32031,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -32216,6 +32610,16 @@
      "views": 8
     },
     "2026-12-26": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 961,
+     "likes": 0,
+     "reach": 8,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 8
+    },
+    "2026-12-27": {
      "comments": 0,
      "ig_reels_avg_watch_time": 961,
      "likes": 0,
@@ -34535,6 +34939,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 136,
@@ -34671,6 +35084,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 130,
@@ -34791,6 +35213,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 3
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 707,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
     }
    },
    "number": 135,
@@ -34848,6 +35280,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -35463,6 +35904,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -36328,6 +36778,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 113,
@@ -36448,6 +36908,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -37347,6 +37816,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-27": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 833,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 137,
@@ -38189,6 +38668,15 @@
      "views": 0
     },
     "2026-12-26": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-27": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
