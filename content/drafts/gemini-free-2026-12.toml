@@ -1,0 +1,392 @@
+# Gemini (free) research drafts, 2026-12-28. NOT posted unless merged into content/.
+
+# PASS
+[[ingredient]]
+id = "bamboo"
+name = "Bamboo"
+full_name = "Bambusa Vulgaris"
+nickname = "Common Bamboo"
+area = "skin"
+heat = "global"
+heat_note = "Olive Young Global bestseller ingredient."
+hot_since = 2024
+hook = "A gentle plant extract for hydrating barrier care"
+what_it_is = "Derived from Bambusa vulgaris, bamboo is a botanical extract featured in topical face creams to provide lightweight moisture."
+origin = "Native to South and Southeast Asia and southern China"
+benefits = [
+  "Helps hydrate skin within daily moisturizing creams",
+  "Supports a soft, conditioned skin feel",
+  "May help comfort skin when combined with panthenol",
+]
+best_for = ["Dry skin", "Dehydrated skin", "Daily barrier care"]
+when = "AM & PM"
+how_to_use = [
+  "Cleanse face thoroughly and pat dry.",
+  "Apply a moderate amount of cream evenly to skin.",
+  "Gently pat until completely absorbed.",
+]
+pairs_with = ["Panthenol", "Vitamin C"]
+avoid_with = []
+good_to_know = [
+  "Robust clinical evidence specifically for bamboo extract is thin.",
+  "Frequently paired with panthenol in popular soothing moisturizers.",
+]
+myth = "Myth: Bamboo extract alone instantly heals a damaged barrier."
+fact = "Evidence for bamboo alone is limited; it is typically supported by ingredients like panthenol."
+keywords = ["bamboo"]
+examples = [
+  {brand = "Purito Seoul", product = "Mighty Bamboo Panthenol Cream 100ml"},
+]
+hashtags = ["#bamboo", "#panthenol", "#barriercream"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA250530960",
+  "https://en.wikipedia.org/wiki/Bambusa_vulgaris",
+]
+
+# PASS
+[[ingredient]]
+id = "noni"
+name = "Noni"
+full_name = "Morinda citrifolia"
+nickname = "Indian mulberry"
+area = "skin"
+heat = "global"
+heat_note = "Olive Young Global bestseller in energy ampoules"
+hot_since = 2024
+hook = "Can this fruit extract truly energize your skin?"
+what_it_is = "A fruit-bearing tree in the coffee family (Rubiaceae), also called Indian mulberry, used in popular topical ampoules."
+origin = "Morinda citrifolia tree of the coffee family"
+benefits = [
+  "Helps deliver an energizing feel to the skin",
+  "Supports skin vitality through topical ampoules",
+  "Helps condition and refresh the skin surface",
+]
+best_for = ["Tired-looking skin", "Skin lacking vitality"]
+when = "AM & PM"
+how_to_use = [
+  "Cleanse skin thoroughly and apply toner",
+  "Dispense a few drops of noni ampoule over face",
+  "Pat gently until absorbed and seal with cream",
+]
+pairs_with = ["Vitamin C", "Citrus flavonoids"]
+avoid_with = []
+good_to_know = [
+  "Direct clinical evidence on topical skin benefits remains limited.",
+  "Derived from Morinda citrifolia, a plant in the coffee family.",
+]
+myth = "Noni is clinically proven to transform skin."
+fact = "Controlled scientific studies on topical noni remain sparse despite ampoule popularity."
+keywords = ["noni"]
+examples = [
+  {brand = "celimax", product = "The Real Noni Energy Ampoule 80ml"},
+]
+hashtags = ["#noni", "#ampoule", "#skincare"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA261044660",
+  "https://en.wikipedia.org/wiki/Morinda_citrifolia",
+]
+
+# PASS
+[[ingredient]]
+id = "pine"
+name = "Pine"
+full_name = "Pinus densiflora"
+nickname = "Korean Red Pine"
+area = "skin"
+heat = "global"
+heat_note = "Olive Young Global bestseller in calming pads"
+hot_since = 2022
+hook = "Looking for a fresh way to calm your skin?"
+what_it_is = "A plant ingredient derived from Pinus densiflora, a conifer tree species native to East Asia and Siberia."
+origin = "Conifer tree native to East Asia and Siberia"
+benefits = [
+  "Helps deliver calming care to the skin",
+  "Supports a soothing skincare routine",
+  "May help comfort stressed or reactive skin",
+]
+best_for = ["Skin needing calming care", "Users of soothing pads"]
+when = "AM & PM"
+how_to_use = [
+  "Take a pre-soaked pine pad after cleansing your face.",
+  "Gently wipe across the skin following facial contours.",
+  "Lightly pat any remaining essence until absorbed.",
+]
+pairs_with = ["Cica", "Vitamin C"]
+avoid_with = []
+good_to_know = [
+  "Direct scientific evidence for pine extract skin benefits remains limited.",
+  "Commonly formulated alongside cica in soothing toner pad products.",
+]
+myth = "Pine extract in skincare is harsh and irritating."
+fact = "Pine is used in gentle toner pads designed specifically to offer calming skin care."
+keywords = ["pine"]
+examples = [
+  {brand = "ROUND LAB", product = "PINE CALMING CICA PAD 50 Sheets"},
+]
+hashtags = ["#pine", "#calmingskin", "#cicapad"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA220414585",
+  "https://en.wikipedia.org/wiki/Pinus_densiflora",
+  "https://pubmed.ncbi.nlm.nih.gov/40776734/",
+]
+
+# PASS
+[[ingredient]]
+id = "glucose"
+name = "Glucose"
+full_name = ""
+nickname = "Glc"
+area = "skin"
+heat = "global"
+heat_note = "Featured in Olive Young Global bestsellers."
+hot_since = 2025
+hook = "A natural sugar monomer that supports skin hydration."
+what_it_is = "Glucose is a simple sugar monomer produced by plants via photosynthesis. In living organisms, it replenishes ATP inside cells to store energy for cellular processes."
+origin = "Plants and algae via photosynthesis"
+benefits = [
+  "Helps support skin hydration in hydro toner formulations",
+  "Supports cell energy by helping replenish ATP inside cells",
+  "Acts as a building block for complex sugar chains (glycans)",
+]
+best_for = ["Dehydrated skin", "Skin needing daily toner"]
+when = "AM & PM"
+how_to_use = [
+  "Step 1: Cleanse your face thoroughly with a mild cleanser.",
+  "Step 2: Apply glucose hydro essence toner over face and neck.",
+  "Step 3: Gently pat into skin until fully absorbed.",
+]
+pairs_with = ["Emollients", "Water"]
+avoid_with = []
+good_to_know = [
+  "Direct clinical skincare evidence for glucose remains limited in literature.",
+  "It is the most abundant sugar monomer in the biosphere.",
+]
+myth = "Glucose cures xerosis cutis or dry skin conditions completely."
+fact = "Glucose helps replenish ATP in cells and serves as a hydration ingredient in toners."
+keywords = ["glucose"]
+examples = [
+  {brand = "FATION", product = "Glucose Hydro Essence Toner 300ml Double Pack"},
+]
+hashtags = ["#glucose", "#hydratingtoner", "#skincare"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA250329245",
+  "https://en.wikipedia.org/wiki/Glucose",
+  "https://pubmed.ncbi.nlm.nih.gov/40265493/",
+]
+
+# PASS
+[[ingredient]]
+id = "green-tangerine"
+name = "Green Tangerine"
+full_name = "Citrus unshiu"
+nickname = "Satsuma Mandarin"
+area = "skin"
+heat = "global"
+heat_note = "Powers bestselling dark spot serums globally"
+hot_since = 2022
+hook = "Can this citrus extract brighten dull skin?"
+what_it_is = "Derived from Citrus unshiu, this citrus fruit extract is naturally rich in flavonoids and vitamin C that provide antioxidant support for skin."
+origin = "Citrus unshiu fruit extract"
+benefits = [
+  "Helps target the appearance of dark spots",
+  "Delivers antioxidant support against external stressors",
+  "Supports a brighter, more radiant complexion",
+]
+best_for = ["Dull skin", "Dark spot concerns", "Uneven skin tone"]
+when = "AM & PM"
+how_to_use = [
+  "Apply a few drops after cleansing and toning your face.",
+  "Gently pat into skin until fully absorbed.",
+  "Seal in with moisturizer and apply SPF during daytime.",
+]
+pairs_with = ["Vitamin C", "Antioxidants"]
+avoid_with = []
+good_to_know = [
+  "Popular in sheet masks, eye patches, and dark spot serums.",
+  "Specific clinical evidence on green tangerine extract is still emerging.",
+]
+myth = "Citrus extracts are too acidic and harsh for everyday face care."
+fact = "Citrus unshiu delivers beneficial flavonoids and vitamin C in cosmetic-safe formulations."
+keywords = ["green tangerine"]
+examples = [
+  {brand = "goodal", product = "Green Tangerine Vita-C Dark Spot Care Eye Patch &alpha;"},
+  {brand = "goodal", product = "Green Tangerine Vita-C Dark Spot Care Serum Mask Sheet &alpha;"},
+  {brand = "goodal", product = "★2026 AWARDS★ goodal Green Tangerine Vita-C Dark Spot Care Serum &alpha; 50ml"},
+]
+hashtags = ["#greentangerine", "#vitac", "#darkspotcare"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA261145065",
+  "https://pubmed.ncbi.nlm.nih.gov/33435726/",
+  "https://pubmed.ncbi.nlm.nih.gov/40776734/",
+]
+
+# FAIL: 매칭된 제품명에 성분 이름이 없음 (키워드가 너무 넓음)
+[[ingredient]]
+id = "phytoncide"
+name = "Phytoncide"
+full_name = "Phytoncides"
+nickname = "Plant Volatiles"
+area = "skin"
+heat = "global"
+heat_note = "Olive Young Global bestseller pad ingredient"
+hot_since = 2024
+hook = "Plant defense compounds adapted for skin pads"
+what_it_is = "Phytoncides are antimicrobial volatile organic compounds derived from plants that help protect against rot."
+origin = "Volatile organic compounds from plants"
+benefits = [
+  "Provides antimicrobial support to help keep skin clean",
+  "Helps protect the skin using plant-derived active compounds",
+  "Helps deliver a refreshing and clarifying feel to skin",
+]
+best_for = ["Microbe-prone skin", "Serum pad users"]
+when = "AM & PM"
+how_to_use = [
+  "Gently wipe a serum pad across clean facial skin",
+  "Dab the remaining plant serum lightly until absorbed",
+  "Follow with your regular skincare routine daily",
+]
+pairs_with = ["Cica", "Plant extracts"]
+avoid_with = []
+good_to_know = [
+  "Clinical skincare evidence on humans remains limited in current published data.",
+  "Naturally derived from plants where they act as organic defense substances.",
+]
+myth = "Phytoncides are toxic chemicals added artificially to skincare pads."
+fact = "They are natural antimicrobial volatile organic compounds produced directly by plants."
+keywords = ["phyton"]
+examples = []
+hashtags = ["#phytoncide", "#kbeauty", "#serumpad"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA241126737",
+  "https://en.wikipedia.org/wiki/Phytoncide",
+]
+
+# FAIL: 과장·의학 표현: 'cure'
+[[ingredient]]
+id = "algae"
+name = "Algae"
+full_name = "Algae Extract"
+nickname = "Seaweed"
+area = "hair"
+heat = "global"
+heat_note = "Featured in global bestseller mineral shampoos"
+hot_since = 2024
+hook = "Can aquatic plant life upgrade your scalp routine?"
+what_it_is = "Algae are a diverse group of aquatic photosynthetic organisms, ranging from microscopic microalgae to large seaweeds, used in hair formulas."
+origin = "Aquatic environments including freshwater and oceans"
+benefits = [
+  "Helps cleanse the hair and scalp when formulated in shampoos",
+  "Provides mineral-rich aquatic care to support the scalp",
+  "Supports gentle daily cleansing routines for hair",
+]
+best_for = ["Scalp cleansing routines", "Mineral hair care fans"]
+when = "Every wash"
+how_to_use = [
+  "Apply shampoo containing algae to wet scalp and hair",
+  "Gently massage across the scalp to build a lather",
+  "Rinse thoroughly with lukewarm water",
+]
+pairs_with = ["Minerals", "Water"]
+avoid_with = []
+good_to_know = [
+  "Evidence on direct hair benefits is limited in clinical literature",
+  "Formulas vary widely from microscopic algae to large seaweeds",
+]
+myth = "Algae in shampoo can cure complex scalp microbiome conditions"
+fact = "Algae shampoos provide cosmetic cleansing and minerals; they do not cure diagnosed scalp diseases."
+keywords = ["algae"]
+examples = [
+  {brand = "growus", product = "Algae Therapy Mineral Shampoo 500ml"},
+]
+hashtags = ["#algaehaircare", "#scalpcare", "#mineralshampoo"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA240925617",
+  "https://en.wikipedia.org/wiki/Algae",
+  "https://pubmed.ncbi.nlm.nih.gov/39073596/",
+]
+
+# FAIL: heat_note 너무 김 (52>50)
+[[ingredient]]
+id = "macadamia"
+name = "Macadamia"
+full_name = "Macadamia Nut"
+nickname = "Queensland Nut"
+area = "hair"
+heat = "global"
+heat_note = "Featured in Olive Young Global bestseller hair care."
+hot_since = 2025
+hook = "Helps condition and soften hair for easier styling."
+what_it_is = "Macadamia is derived from trees indigenous to Australia. It is popular in hair care products like shampoos and treatments to help condition and soften hair."
+origin = "Australia"
+benefits = [
+  "Helps soften and condition dry hair strands.",
+  "Supports smoother hair texture during daily washing.",
+  "Complements moisturizing ingredients like honey.",
+]
+best_for = ["Dry hair", "Unmanageable hair"]
+when = "Every wash"
+how_to_use = [
+  "Apply macadamia shampoo to wet scalp and hair.",
+  "Massage gently into a rich lather and rinse well.",
+  "Follow with a matching macadamia hair treatment.",
+]
+pairs_with = ["Honey"]
+avoid_with = []
+good_to_know = [
+  "Direct scientific evidence on hair care efficacy is limited.",
+  "Popularly paired with honey in Korean hair care formulas.",
+]
+myth = "Macadamia can permanently cure split ends or regrow hair."
+fact = "It helps condition and soften the surface of hair strands during routine cleansing."
+keywords = ["macadamia"]
+examples = [
+  {brand = "KUNDAL", product = "Honey & Macadamia Nature Shampoo&Treatment 300ml #Baby Powder"},
+]
+hashtags = ["#macadamia", "#haircare", "#kbeauty"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA251135535",
+  "https://en.wikipedia.org/wiki/Macadamia",
+]
+
+# PASS
+[[ingredient]]
+id = "annatto"
+name = "Annatto"
+full_name = "Bixa Orellana"
+nickname = "Achiote"
+area = "hair"
+heat = "global"
+heat_note = "Olive Young Global bestseller in hair oil."
+hot_since = 2022
+hook = "A botanical oil ingredient trending in hair care."
+what_it_is = "Annatto is derived from Bixa orellana, a plant native to Mexico, Central, and South America. It is featured in nourishing hair oil formulations."
+origin = "Native to Mexico, Central and South America"
+benefits = [
+  "Helps condition and soften hair strands.",
+  "Supports hair nourishment in leave-in oil formulas.",
+  "May offer general antioxidant protection in hair products.",
+]
+best_for = ["Dry hair", "Frizzy ends", "Hair conditioning"]
+when = "Every wash"
+how_to_use = [
+  "Dispense a small amount of hair oil onto your palms.",
+  "Work evenly through damp or dry lengths of hair.",
+  "Style as usual without rinsing out.",
+]
+pairs_with = ["hair oil", "nourishing oils"]
+avoid_with = []
+good_to_know = [
+  "Direct hair research on annatto is thin; use with standard care.",
+  "Formulated primarily inside leave-in hair oil products.",
+]
+myth = "Annatto is clinically proven to regrow or permanently repair hair."
+fact = "Direct hair research is thin, though it is used as a plant extract in cosmetic hair oils."
+keywords = ["annatto"]
+examples = [
+  {brand = "BRITISH M", product = "Annatto Hair Oil 70ml"},
+]
+hashtags = ["#annatto", "#hairoil", "#haircare"]
+sources = [
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA250631632",
+  "https://en.wikipedia.org/wiki/Bixa_orellana",
+]
