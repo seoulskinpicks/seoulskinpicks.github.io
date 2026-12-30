@@ -19501,6 +19501,101 @@
       "ig_media_id": "18134283964873480",
       "permalink": "https://www.instagram.com/p/Dhj9lNnFT2p/",
       "published_at": "2026-12-30T15:02+09:00"
+    },
+    {
+      "number": 163,
+      "date": "2026-12-30",
+      "source": "myth",
+      "key": "my-mugwort+glutathione+heartleaf+retinal",
+      "brand": "",
+      "name": "K-beauty myths vs. facts: Mugwort, Glutathione, Heartleaf, Retinal",
+      "link": "",
+      "links": {},
+      "products": [],
+      "data": {
+        "items": [
+          {
+            "id": "mugwort",
+            "name": "Mugwort",
+            "area": "skin",
+            "myth": "Plant-based means it's allergy-free.",
+            "fact": "Mugwort is in the daisy (Asteraceae) family; people allergic to ragweed-type plants can react to it.",
+            "sources": [
+              "https://www.newsis.com/view/NISX20181127_0000484975",
+              "https://dermapproved.com/ingredients/mugwort/"
+            ]
+          },
+          {
+            "id": "glutathione",
+            "name": "Glutathione",
+            "area": "skin",
+            "myth": "Glutathione serums work like glutathione IV drips.",
+            "fact": "IV drips lack proof and carry risks. Topicals offer gentle, gradual glow support alongside daily SPF.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/27088927/",
+              "https://www.yesstyle.com/en/medicube-pdrn-pink-glutathione-serum-mist-100ml/info.html/pid.1137573729",
+              "https://www.amazon.com/Genabelle-Glutathione-Vita-Glow-Spicule/dp/B0DGX7X33Z",
+              "https://skinsort.com/products/products-with-glutathione-from-korean-brands"
+            ]
+          },
+          {
+            "id": "heartleaf",
+            "name": "Heartleaf",
+            "area": "skin",
+            "myth": "A higher % of heartleaf always means a stronger effect.",
+            "fact": "Label % is the extract's share, not its active content; formula and extraction method matter more.",
+            "sources": [
+              "https://incidecoder.com/ingredients/houttuynia-cordata-extract",
+              "https://en.wikipedia.org/wiki/Houttuynia_cordata",
+              "https://anua.com/products/heartleaf-77-soothing-toner",
+              "https://skinsort.com/products/products-with-houttuynia-cordata-extract-from-korean-brands"
+            ]
+          },
+          {
+            "id": "retinal",
+            "name": "Retinal",
+            "area": "skin",
+            "myth": "Retinal is just a harsher retinol that most people can't use.",
+            "fact": "It works in fewer steps, but low strengths introduced slowly suit many skin types.",
+            "sources": [
+              "https://en.wikipedia.org/wiki/Retinal",
+              "https://dermnetnz.org/topics/topical-retinoids",
+              "https://www.koreanskincarecoach.com/blog/the-complete-guide-to-spicule-skincare",
+              "https://skinsort.com/products/products-with-retinal-from-korean-brands"
+            ]
+          }
+        ]
+      },
+      "category": "myth",
+      "folder": "163",
+      "slides": 6,
+      "caption": "4 K-beauty myths, fact-checked 🔍\nMyth or fact? Swipe before you read the answers.\n\n🧪 Mugwort\n❌ Myth: Plant-based means it's allergy-free.\n✅ Fact: Mugwort is in the daisy (Asteraceae) family; people allergic to ragweed-type plants can react to it.\n\n🧪 Glutathione\n❌ Myth: Glutathione serums work like glutathione IV drips.\n✅ Fact: IV drips lack proof and carry risks. Topicals offer gentle, gradual glow support alongside daily SPF.\n\n🧪 Heartleaf\n❌ Myth: A higher % of heartleaf always means a stronger effect.\n✅ Fact: Label % is the extract's share, not its active content; formula and extraction method matter more.\n\n🧪 Retinal\n❌ Myth: Retinal is just a harsher retinol that most people can't use.\n✅ Fact: It works in fewer steps, but low strengths introduced slowly suit many skin types.\n\nWhich one did you believe? Tell me below 👇\n\n🔖 Save this for later · Follow @seoul.skin.picks for daily K-beauty know-how\nInfo only, not medical advice. Patch test new products.\n.\n#skincaremyths #kbeauty #skincarefacts #koreanskincare",
+      "hook": "4 K-beauty myths, fact-checked",
+      "bullets": [
+        "Mugwort: Mugwort is in the daisy (Asteraceae) family; people allergic to ragweed-type plants can react to it.",
+        "Glutathione: IV drips lack proof and carry risks. Topicals offer gentle, gradual glow support alongside daily SPF.",
+        "Heartleaf: Label % is the extract's share, not its active content; formula and extraction method matter more."
+      ],
+      "status": "published",
+      "reel": {
+        "mode": "auto",
+        "video": "reels/163.mp4",
+        "cover": "reels/163.jpg",
+        "seconds": 24.45,
+        "track": "seoul-morning",
+        "status": "published",
+        "media_id": "17914153218600091",
+        "permalink": "https://www.instagram.com/reel/Dhle3ALhR-h/"
+      },
+      "story": {
+        "image": "stories/163.jpg",
+        "status": "published",
+        "media_id": "18116178335247357"
+      },
+      "ig_media_id": "17914153218600091",
+      "permalink": "https://www.instagram.com/reel/Dhle3ALhR-h/",
+      "card_skipped": true,
+      "published_at": "2026-12-31T05:12+09:00"
     }
   ],
   "tool_history": [
