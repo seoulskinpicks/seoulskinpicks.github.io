@@ -1008,6 +1008,17 @@
     "views": 86
    },
    "media_count": 195
+  },
+  "2026-12-31": {
+   "followers": 4,
+   "last_7_days": {
+    "accounts_engaged": 0,
+    "profile_links_taps": 0,
+    "reach": 60,
+    "total_interactions": 0,
+    "views": 73
+   },
+   "media_count": 197
   }
  },
  "media": {
@@ -1456,6 +1467,16 @@
      "views": 31
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1859,
+     "likes": 0,
+     "reach": 30,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 31
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1859,
      "likes": 0,
@@ -2304,6 +2325,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 4
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 867,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 4
     }
    },
    "number": 125,
@@ -2514,6 +2545,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 690,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 127,
@@ -2626,6 +2667,16 @@
      "views": 5
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 935,
+     "likes": 0,
+     "reach": 5,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 935,
      "likes": 0,
@@ -2964,6 +3015,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -3474,6 +3534,16 @@
      "views": 2
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1262,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1262,
      "likes": 0,
@@ -4236,6 +4306,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -6019,6 +6098,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 1
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 590,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 1
     }
    },
    "number": 147,
@@ -6514,6 +6603,26 @@
    "posted": "2026-10-20",
    "ts": "2026-10-20T04:40:15+0000",
    "type": "carousel"
+  },
+  "17914153218600091": {
+   "head": "4 K-beauty myths, fact-checked 🔍\nMyth or fact? Swipe before you read t",
+   "history": {
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
+    }
+   },
+   "number": 163,
+   "permalink": "https://www.instagram.com/reel/Dhle3ALhR-h/",
+   "posted": "2026-12-30",
+   "ts": "2026-12-30T20:12:43+0000",
+   "type": "reel"
   },
   "17914513080503266": {
    "head": "Konjac sponge: the gentle cleansing classic ✨\n#ad | 🛍 Shop: link in bi",
@@ -7097,6 +7206,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -8747,6 +8865,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 148,
@@ -8799,6 +8926,16 @@
      "views": 2
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 750,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 750,
      "likes": 0,
@@ -9079,6 +9216,16 @@
      "views": 2
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1291,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1291,
      "likes": 0,
@@ -11529,6 +11676,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 116,
@@ -12554,6 +12711,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 30
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1244,
+     "likes": 0,
+     "reach": 26,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 30
     }
    },
    "number": 129,
@@ -13335,6 +13502,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 11
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2281,
+     "likes": 0,
+     "reach": 9,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 11
     }
    },
    "number": 121,
@@ -13738,6 +13915,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -14157,6 +14343,16 @@
      "views": 8
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1524,
+     "likes": 0,
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 8
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1524,
      "likes": 0,
@@ -15362,6 +15558,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 12
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 571,
+     "likes": 0,
+     "reach": 13,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 12
     }
    },
    "number": 134,
@@ -15727,6 +15933,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 3
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 14761,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
     }
    },
    "number": null,
@@ -15971,6 +16187,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 118,
@@ -16118,6 +16343,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -16790,6 +17024,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 958,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 139,
@@ -16892,6 +17136,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -17231,6 +17484,16 @@
      "views": 5
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1460,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 5
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1460,
      "likes": 0,
@@ -17585,6 +17848,15 @@
      "views": 1
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 1
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 1,
@@ -21209,6 +21481,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 145,
@@ -23949,6 +24231,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 150,
@@ -24186,6 +24477,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -24737,6 +25037,16 @@
     "2026-12-30": {
      "comments": 0,
      "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 214,
      "likes": 0,
      "reach": 0,
      "saved": 0,
@@ -25513,6 +25823,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -27067,6 +27386,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 114,
@@ -27088,6 +27417,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -29336,6 +29674,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 159,
@@ -29877,6 +30225,25 @@
    "permalink": "https://www.instagram.com/p/Dedjj0xG4cL/",
    "posted": "2026-10-14",
    "ts": "2026-10-14T04:45:22+0000",
+   "type": "carousel"
+  },
+  "18134283964873480": {
+   "head": "Kojic acid: the dark-spot pick behind Amazon hits 🧪\nIngredient 101 · K",
+   "history": {
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    }
+   },
+   "number": 162,
+   "permalink": "https://www.instagram.com/p/Dhj9lNnFT2p/",
+   "posted": "2026-12-30",
+   "ts": "2026-12-30T06:02:23+0000",
    "type": "carousel"
   },
   "18134825176782746": {
@@ -30458,6 +30825,16 @@
      "views": 4
     },
     "2026-12-30": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 1529,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 4
+    },
+    "2026-12-31": {
      "comments": 0,
      "ig_reels_avg_watch_time": 1529,
      "likes": 0,
@@ -31088,6 +31465,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 13
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2183,
+     "likes": 0,
+     "reach": 13,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 13
     }
    },
    "number": 149,
@@ -31641,6 +32028,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -33022,6 +33418,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 120,
@@ -33223,6 +33628,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -35519,6 +35933,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 59
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 2197,
+     "likes": 0,
+     "reach": 49,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 59
     }
    },
    "number": 157,
@@ -36198,6 +36622,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 136,
@@ -36370,6 +36803,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 130,
@@ -36530,6 +36972,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 3
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 707,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 3
     }
    },
    "number": 135,
@@ -36623,6 +37075,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -37274,6 +37735,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -38332,6 +38802,15 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 0
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
     }
    },
    "number": 132,
@@ -39264,6 +39743,16 @@
      "shares": 0,
      "total_interactions": 0,
      "views": 2
+    },
+    "2026-12-31": {
+     "comments": 0,
+     "ig_reels_avg_watch_time": 833,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 2
     }
    },
    "number": 137,
@@ -39276,6 +39765,15 @@
    "head": "Why so many K-hair oils are named after silk 💇‍♀️\nHair & scalp 101 · S",
    "history": {
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
@@ -40161,6 +40659,15 @@
      "views": 0
     },
     "2026-12-30": {
+     "comments": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "total_interactions": 0,
+     "views": 0
+    },
+    "2026-12-31": {
      "comments": 0,
      "likes": 0,
      "reach": 0,
