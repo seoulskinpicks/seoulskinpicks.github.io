@@ -628,3 +628,69 @@ id = "resveratrol"
 name = "Resveratrol"
 area = "skin"
 keywords = ["레스베라트롤 세럼", "레스베라트롤 크림", "레스베라트롤 앰플", "레스베라트롤 화장품"]
+
+[[term]]
+id = "green-tangerine"
+name = "Green tangerine"
+area = "skin"
+keywords = ["청귤 세럼", "청귤 비타C", "청귤 앰플", "청귤 크림"]
+
+[[term]]
+id = "tea-tree-skin"
+name = "Tea tree (skin)"
+area = "skin"
+keywords = ["티트리 크림", "티트리 토너", "티트리 시카", "티트리 패드"]
+
+[[term]]
+id = "deep-sea-water"
+name = "Deep sea water"
+area = "skin"
+keywords = ["해양심층수 토너", "독도 토너", "해양심층수 화장품", "해양심층수 크림"]
+
+[[term]]
+id = "noni"
+name = "Noni"
+area = "skin"
+keywords = ["노니 앰플", "노니 세럼", "노니 크림", "노니 에너지 앰플"]
+
+[[term]]
+id = "soybean"
+name = "Soybean"
+area = "skin"
+keywords = ["콩 에센스", "빈 에센스", "대두 세럼", "두유 세럼", "소이 세럼"]
+
+[[term]]
+id = "oat"
+name = "Oat"
+area = "skin"
+keywords = ["오트 크림", "귀리 크림", "오트밀 크림", "오트 수분크림"]
+
+[[term]]
+id = "argireline"
+name = "Argireline"
+area = "skin"
+keywords = ["아지렐린", "아세틸헥사펩타이드", "아지렐린 세럼", "아지렐린 앰플"]
+
+[[term]]
+id = "vitamin-e"
+name = "Vitamin E"
+area = "skin"
+keywords = ["비타민E 크림", "토코페롤 크림", "비타민E 세럼", "토코페롤 세럼"]
+
+[[term]]
+id = "camellia-oil"
+name = "Camellia oil"
+area = "hair"
+keywords = ["동백오일 헤어", "츠바키 샴푸", "동백 헤어오일", "동백오일 머리"]
+
+[[term]]
+id = "pumpkin-seed"
+name = "Pumpkin seed oil"
+area = "hair"
+keywords = ["호박씨 오일 두피", "호박씨오일 탈모", "호박씨 두피", "호박씨 오일 헤어"]
+
+[[term]]
+id = "onion"
+name = "Onion"
+area = "hair"
+keywords = ["양파 샴푸", "양파 탈모 샴푸", "양파즙 두피", "어니언 샴푸"]

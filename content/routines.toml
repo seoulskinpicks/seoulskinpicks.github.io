@@ -242,6 +242,55 @@ tips = [
 ]
 
 [[routine]]
+id = "rough-texture"
+area = "skin"
+concern = "Rough, bumpy texture"
+title = "The smooth-skin routine"
+hook = "Smoother skin comes from gentle, steady care"
+why = "Rough texture usually means dead skin building up plus dryness, so a mild acid a few nights a week and steady moisture work better than scrubs."
+am = [
+  "Gentle low-pH cleanser",
+  "Hydrating toner, patted in",
+  "Moisturizer with urea or ceramides",
+  "Sunscreen SPF 30+",
+]
+pm = [
+  "Double cleanse if you wore sunscreen or makeup",
+  "PHA toner, 2-3 nights a week",
+  "Ceramide serum or cream on the other nights",
+  "Richer moisturizer to seal",
+]
+key = ["pha", "urea", "ceramides"]
+tips = [
+  "Skip gritty scrubs: they can leave skin rougher and redder.",
+  "Start acids slowly; tingling that lasts or stings means back off.",
+]
+
+[[routine]]
+id = "post-procedure"
+area = "skin"
+concern = "Skin after a clinic treatment"
+title = "The calm-down routine"
+hook = "After a clinic visit, keep it simple and calm"
+why = "After lasers or peels skin is more sensitive, so the Korean 'after-care' approach is fewer steps: gentle cleansing, soothing moisture and strict sun protection."
+am = [
+  "Lukewarm water or a very gentle cleanser",
+  "Panthenol or cica soothing serum",
+  "Plain barrier cream",
+  "Sunscreen SPF 50, reapplied outdoors",
+]
+pm = [
+  "Gentle cleanser; no scrubbing or brushes",
+  "Centella or PDRN serum",
+  "Barrier cream in a thicker layer",
+]
+key = ["panthenol", "centella", "pdrn"]
+tips = [
+  "Always follow your clinic's aftercare instructions first.",
+  "Pause retinoids and acids until your skin feels normal again.",
+]
+
+[[routine]]
 id = "breakouts"
 area = "skin"
 concern = "Oily, breakout-prone skin"

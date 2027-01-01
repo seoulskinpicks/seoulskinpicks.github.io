@@ -353,6 +353,42 @@ sources = [
 ]
 
 [[versus]]
+id = "ingredients-2027-01"
+year = 2027
+topic = "Ingredients"
+title = "Hot in Seoul vs. hot abroad"
+subtitle = "Jan 2027: Korea's year-end awards vs. global sales"
+korea = [
+  {name = "PDRN", why = "#1 tracked on Naver; searches +46% (Dec 21-27, 2026)"},
+  {name = "TXA", why = "Naver searches up 131% in one week (late Dec 2026)"},
+  {name = "Ceramides", why = "Tonymoly ceramide toner: #1 in Hwahae Awards 2026"},
+  {name = "Hyaluronic acid", why = "3 of Hwahae's 2026 top 5 products are HA lines"},
+  {name = "Glutathione", why = "numbuzin No.5 ampoule won Olive Young Awards 2026"},
+]
+global = [
+  {name = "Ceramides", why = "Illiyoon cream: #3 Amazon US beauty, Black Friday"},
+  {name = "PDRN", why = "Anua PDRN serum: #4 overall in Japan's @cosme 2026"},
+  {name = "Azelaic acid", why = "Anua azelaic serum: Amazon US beauty top 20 (BFCM)"},
+  {name = "Alpha arbutin", why = "COSRX arbutin serum: top 10 at Qoo10 Japan awards"},
+  {name = "Kojic acid", why = "Dr.Melaxin kojic spray: a TikTok Shop US hit (Oct)"},
+]
+both = ["PDRN", "Ceramides"]
+next = [
+  {name = "Myricetin (Sweat-X)", why = "Cosmax and L'Oreal's expression-line material"},
+  {name = "NAD transfersome", why = "LG H&H's 13-year NAD delivery tech (Dec 2026)"},
+  {name = "Heartleaf PCA", why = "Daebong LS's 'glass skin' heartleaf extract (Dec)"},
+]
+basis = "Naver search data (week of Dec 21, 2026), Hwahae and Olive Young Awards 2026, @cosme and Qoo10 Japan awards, and Amazon Black Friday 2026 data as reported by the press"
+sources = [
+  "https://www.hwahae.co.kr/awards/home/2026",
+  "https://www.khan.co.kr/article/202612040855018",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950052.html",
+  "https://www.newswire.co.kr/newsRead.php?no=1047472",
+  "https://www.ftoday.co.kr/news/articleView.html?idxno=371652",
+  "https://www.bebolddigital.com/news/medicube-vs-dr-melaxin-tiktok-shop",
+]
+
+[[versus]]
 id = "ingredients-2026-12"
 year = 2026
 topic = "Ingredients"

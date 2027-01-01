@@ -18,6 +18,24 @@
 # sources = ["https://...", "https://..."]            # at least 2 public pages
 
 [[issue]]
+id = "2027-01"
+date = "2027-01-01"
+title = "What the K-beauty industry is betting on"
+hook = "4 bets Korean beauty labs are making for 2027"
+items = [
+  { name = "Myricetin 'Sweat-X'", signal = "Cosmax and L'Oreal publish their first joint paper (Dec 14, 2026)", why = "A plant flavonoid (found in guava and others) studied for expression lines. Made for anti-aging products; none on shelves yet." },
+  { name = "NAD transfersome", signal = "LG H&H's 'NAD Power24' delivery material (Dec 2026)", why = "A 13-year project to carry NAD into skin, separate from NMN. Already used in The Whoo's Bichup NAD Power Ampoule." },
+  { name = "Heartleaf 'PCA Glow'", signal = "Daebong LS lands its first export order (Dec 28, 2026)", why = "A Jeju heartleaf extract made by subcritical-water extraction, pitched for 'glass skin'. A Thai brand is discussing a 2027 launch." },
+  { name = "Barrier longevity", signal = "Amorepacific AESTURA talk at a Singapore skin workshop (Nov 2026)", why = "The idea that keeping the barrier strong is part of aging well. Green-tea epicatechin was named as a possible helper; early stage." },
+]
+sources = [
+  "https://biz.heraldcorp.com/article/10968151",
+  "https://www.joongangenews.com/news/articleView.html?idxno=571811",
+  "https://www.fnnews.com/news/202612280910005452",
+  "https://www.apgroup.com/int/ko/news/2026-11-30-1.html",
+]
+
+[[issue]]
 id = "2026-12"
 date = "2026-12-01"
 title = "What the K-beauty industry is betting on"

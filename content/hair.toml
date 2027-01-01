@@ -1201,6 +1201,139 @@ sources = [
 ]
 
 [[ingredient]]
+id = "camellia-oil"
+name = "Camellia oil"
+full_name = "Camellia japonica seed oil"
+nickname = "Japan's tsubaki oil"
+area = "hair"
+heat = "both"
+heat_note = "TSUBAKI: #22 Olive Young shampoo (Oct 2026)"
+hot_since = 2024
+hook = "Camellia oil: the hair oil Japan and Korea share"
+what_it_is = "Camellia oil is pressed from the seeds of Camellia japonica, grown in Japan and on Jeju. It's a classic hair oil, now in shampoos, masks and serums."
+origin = "Camellia japonica seeds, Japan and Jeju Island"
+benefits = [
+  "Helps hair feel softer and smoother",
+  "Adds shine without a heavy feel",
+  "Supports dry, damaged-feeling lengths",
+]
+best_for = ["Dry or bleached hair", "Frizzy ends"]
+when = "After washing"
+how_to_use = [
+  "Warm 1-2 drops of oil between your palms",
+  "Smooth over damp mid-lengths and ends",
+  "Keep it off the scalp if your roots get oily",
+]
+pairs_with = ["Argan oil", "Keratin", "Silk protein"]
+avoid_with = []
+good_to_know = [
+  "In a lab test on bleached hair, a camellia-oil conditioner made strands stronger.",
+  "That study used hair swatches, not people, and didn't test the scalp.",
+  "'Camellia sinensis' on a label is green tea, not camellia oil.",
+]
+myth = "Camellia oil makes hair grow thicker."
+fact = "It's studied for conditioning strands, not growth. Lab tests suggest it may help bleached hair stay stronger."
+keywords = ["camellia", "tsubaki"]
+examples = [
+  {brand = "TSUBAKI", product = "Premium Moist & Repair Shampoo"},
+]
+hashtags = ["#camelliaoil", "#hairoil", "#damagedhair"]
+sources = [
+  "https://link.springer.com/10.1186/s40691-021-00282-5",
+  "https://beauticslab.com/marketing/monthly-rankings/2026/10/shampoo-conditioner",
+  "https://incidecoder.com/products/shiseido-tsubaki-premium-moist-repair-shampoo",
+]
+
+[[ingredient]]
+id = "pumpkin-seed"
+name = "Pumpkin seed oil"
+full_name = "Cucurbita pepo seed oil"
+nickname = "The hair-density oil"
+area = "hair"
+heat = "global"
+heat_note = "Star of CurlMix's US hair growth serum"
+hot_since = 2024
+hook = "Pumpkin seed oil for hair: what's the evidence?"
+what_it_is = "An oil pressed from pumpkin seeds, rich in fatty acids and vitamin E. It's popular in US scalp serums, and it's taken as a supplement for thinning hair."
+origin = "Seeds of the pumpkin (Cucurbita pepo)"
+benefits = [
+  "Helps condition a dry scalp and hair",
+  "May support a fuller look when taken as capsules",
+  "Light oil that blends well with other scalp oils",
+]
+best_for = ["Thinning-looking hair", "Dry scalp"]
+when = "2-3 times a week"
+how_to_use = [
+  "Part hair and apply a few drops to the scalp",
+  "Massage gently for 1-2 minutes",
+  "Leave on, or shampoo out later if it feels oily",
+]
+pairs_with = ["Rosemary", "Caffeine", "Biotin"]
+avoid_with = []
+good_to_know = [
+  "The key human trial (76 men, 24 weeks) used oral capsules, not scalp oil.",
+  "Evidence for putting it on the scalp comes from a mouse study so far.",
+  "Sudden or patchy hair loss needs a dermatologist, not an oil.",
+]
+myth = "Rubbing pumpkin seed oil on your scalp is proven to thicken hair."
+fact = "The human trial used capsules: hair counts rose 40% vs 10% on placebo. Scalp use hasn't been tested in people."
+keywords = ["pumpkin"]
+examples = [
+  {brand = "CurlMix", product = "Pumpkin Power Hair Growth Serum"},
+]
+hashtags = ["#pumpkinseedoil", "#scalpcare", "#thinninghair"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4017725/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6823528",
+  "https://health.clevelandclinic.org/pumpkin-seed-oil-for-hair",
+  "https://curlmix.com/products/pumpkin-power-hair-serum",
+]
+
+[[ingredient]]
+id = "onion"
+name = "Onion"
+full_name = "Onion juice & extract (Allium cepa)"
+nickname = "The viral DIY hair rinse"
+area = "hair"
+heat = "global"
+heat_note = "WOW's onion hair line restocked for Prime Day"
+hot_since = 2022
+hook = "Onion for hair: viral DIY trick or real help?"
+what_it_is = "Onion juice is a long-running DIY hair trick, and onion extract now shows up in shampoos and oils. It's rich in sulfur compounds, the idea behind the trend."
+origin = "Onion bulbs (Allium cepa)"
+benefits = [
+  "Adds sulfur-rich plant compounds to scalp care",
+  "May support a cleaner, fresher-feeling scalp",
+  "Easy to try in a ready-made shampoo",
+]
+best_for = ["DIY hair-care fans", "Oily scalps"]
+when = "Every wash"
+how_to_use = [
+  "Choose a ready-made shampoo over raw juice",
+  "Lather on the scalp, leave 1-2 minutes, then rinse",
+  "Patch test first; onion can sting skin",
+]
+pairs_with = ["Black seed oil", "Biotin", "Rosemary"]
+avoid_with = ["Broken or irritated scalp"]
+good_to_know = [
+  "The main study was small: 38 people with patchy hair loss (alopecia areata), 2002.",
+  "Raw onion can redden and itch skin, and the smell lingers.",
+  "No good trials test onion shampoos for everyday thinning.",
+]
+myth = "Onion juice works for every type of hair loss."
+fact = "The one known study was small and in patchy hair loss (alopecia areata). Evidence for other types is thin."
+keywords = ["onion"]
+examples = [
+  {brand = "WOW Skin Science", product = "Red Onion Black Seed Oil Shampoo"},
+]
+hashtags = ["#onionshampoo", "#haircaretips", "#scalpcare"]
+sources = [
+  "https://www.medicalnewstoday.com/articles/319515.php",
+  "https://www.healthline.com/health/onion-juice-for-hair",
+  "https://www.businesswire.com/news/home/20240711135683/en/WOW-Skin-Science-Red-Onion-Black-Seed-Oil-Line-Restocked-in-Time-for-Amazon-Prime-Day",
+]
+
+[[ingredient]]
 id = "scalp-niacinamide"
 name = "Niacinamide"
 full_name = "Niacinamide for the scalp"

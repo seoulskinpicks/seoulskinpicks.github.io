@@ -51,6 +51,17 @@ words = [
 ]
 
 [[set]]
+id = "reviews"
+title = "Review words"
+hook = "4 words you'll see in every Korean review"
+words = [
+  { ko = "꿀템", rom = "kkultem", en = "must-have (honey item)", note = "'Kkul' means honey. A great, often affordable product everyone should try." },
+  { ko = "인생템", rom = "insaengtem", en = "holy grail (life item)", note = "A product so good it changed your routine. The highest praise in a review." },
+  { ko = "화잘먹", rom = "hwajalmeok", en = "makeup sits well", note = "Short for 'makeup eats well'. Skincare or primer that helps foundation go on smoothly." },
+  { ko = "재구매", rom = "jaegumae", en = "repurchase", note = "A review badge: 'jaegumae' plus a number shows how many times someone rebought it." },
+]
+
+[[set]]
 id = "shopping"
 title = "Shopping words"
 hook = "Words to know before your Olive Young haul"

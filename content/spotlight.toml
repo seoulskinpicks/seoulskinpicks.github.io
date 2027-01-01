@@ -27,6 +27,64 @@
 # English only (no Hangul). Claim-safe wording (helps, supports, known for, may).
 
 [[issue]]
+id = "2027-01-japan"
+region = "japan"
+date = "2027-01-01"
+title = "What's hot in Japan right now"
+hook = "Japan's 2026 beauty awards went big on K-beauty"
+items = [
+  { name = "Anua PDRN capsule serum", signal = "#4 overall in @cosme Best Cosme Awards 2026 (Nov 18)", why = "The first Korean brand to top @cosme's yearly serum category. A PDRN + hyaluronic acid serum known for hydration; its mask placed #7." },
+  { name = "K-beauty at Qoo10 awards", signal = "Qoo10 Mega Beauty Awards 2026: Korea won 44 of 62 categories (Dec 8)", why = "Skincare in the overall top 10 included COSRX's alpha-arbutin serum, Aestura's barrier cream and celimax's retinal booster." },
+  { name = "UNOVE damage hair mask", signal = "#2 rinse-off hair care, @cosme Best Cosme Awards 2026", why = "A Korean mask known for smoothing damaged, frizzy hair. Hair texture care is also on LIPS's list of 2027 buzzwords in Japan." },
+  { name = "Bubble care", signal = "@cosme's trend forecast for the first half of 2027 (Nov 2026)", why = "Foaming masks, toners and essences are spreading from Korea to Japan. A quick, fun step for busy mornings or before makeup." },
+]
+sources = [
+  "https://www.newswire.co.kr/newsRead.php?no=1047472",
+  "https://www.istyle.co.jp/news/press/2026/11/1118-bc.html",
+  "https://www.ftoday.co.kr/news/articleView.html?idxno=371652",
+  "https://www.theguru.co.kr/news/article.html?no=110019",
+  "https://cancam.jp/archives/1777807",
+  "https://media.kawa-colle.jp/_ct/17877827",
+]
+
+[[issue]]
+id = "2027-01-us"
+region = "us"
+date = "2027-01-01"
+title = "What's hot in the US right now"
+hook = "The K-beauty items that won Amazon's Cyber Week"
+items = [
+  { name = "Illiyoon ceramide cream", signal = "#3 in Amazon US Beauty overall, Black Friday-Cyber Monday 2026", why = "About 300,000 sold in the Nov 19-30 event, per Korean press. A budget ceramide cream known for dry, sensitive skin." },
+  { name = "Mise-en-scene hair serum", signal = "#1 in Amazon US haircare sales, Black Friday-Cyber Monday 2026", why = "A cult Korean hair serum known for smoothing frizz and adding shine. The brand's US sales rose 485% year on year." },
+  { name = "Anua PDRN & azelaic", signal = "Three Anua items in Amazon US beauty's top 20 (BFCM 2026)", why = "A PDRN cream, a PDRN mist and an azelaic acid serum. The same PDRN line won big at Japan's @cosme awards too." },
+  { name = "More Olive Young stores", signal = "Olive Young plans 5 more California stores by mid-2027", why = "That takes its US total to seven after Pasadena, so more shoppers can test K-beauty in person instead of only online." },
+]
+sources = [
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950052.html",
+  "https://news.mtn.co.kr/article/2026120214044836008",
+  "https://corp.oliveyoung.com/en/newsroom/press/350",
+]
+
+[[issue]]
+id = "2027-01-filings"
+region = "filings"
+date = "2027-01-01"
+title = "New K-beauty patents and ingredient filings"
+hook = "New K-beauty patents and ingredient names to know"
+items = [
+  { name = "New vitamin C derivative", signal = "Phantomedic: INCI name Methoxy PEG-7 Ascorbic Acid listed (Nov 2026)", why = "A Korean vitamin C form now has an official ingredient name, so brands can put it on labels. A listing is not a product yet." },
+  { name = "NAD + NMN wrinkle formula", signal = "Phantomedic: Korean patent registered (Dec 10, 2026)", why = "Covers a cream formula combining NAD, NMN, hyaluronic acid and elastin for wrinkle care. A patent is not proof that it works." },
+  { name = "29 PDRN patent filings", signal = "GFC Life Science files 29 PDRN patent applications (Dec 2026)", why = "25 from plants like ginseng, green tea and centella, and 4 from microbes. Sold to brands as raw materials; filings only for now." },
+  { name = "Native pondweed extract", signal = "Nakdonggang National Institute files a brightening patent (Dec 9)", why = "An extract of a native freshwater plant cut melanin about 24% in lab cell tests. Lab data only; no product yet." },
+]
+sources = [
+  "https://www.biotimes.co.kr/news/articleView.html?idxno=36434",
+  "https://www.sentv.co.kr/article/view/sentv202612100202",
+  "https://www.thekbs.co.kr/news/articleView.html?idxno=15486",
+  "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=117188",
+]
+
+[[issue]]
 id = "2026-12-japan"
 region = "japan"
 date = "2026-12-01"

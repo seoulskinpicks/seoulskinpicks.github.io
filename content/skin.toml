@@ -3074,6 +3074,360 @@ sources = [
 ]
 
 [[ingredient]]
+id = "green-tangerine"
+name = "Green tangerine"
+full_name = "Unripe Citrus unshiu extract"
+nickname = "Jeju's unripe tangerine"
+area = "skin"
+heat = "korea"
+heat_note = "goodal's serum: an Olive Young Awards 2026 pick"
+hot_since = 2020
+hook = "Green tangerine: Jeju's unripe citrus for glow"
+what_it_is = "An extract of tangerines (Citrus unshiu) picked while still green, mostly on Jeju Island. goodal's best-known serum is 70% green tangerine extract, paired with vitamin C."
+origin = "Unripe Citrus unshiu fruit, mostly from Jeju"
+benefits = [
+  "Citrus flavonoids are antioxidants that may help protect skin",
+  "Supports a brighter, more even-looking tone",
+  "Light, fresh texture that layers easily",
+]
+best_for = ["Dull-looking skin", "Uneven tone", "Oily to normal skin"]
+when = "AM & PM"
+how_to_use = [
+  "Apply 2-3 drops after toner",
+  "Pat in, then follow with moisturizer",
+  "Use sunscreen by day to protect your tone care",
+]
+pairs_with = ["Niacinamide", "Vitamin C", "Hyaluronic acid"]
+avoid_with = []
+good_to_know = [
+  "Studies on Citrus unshiu extract for skin tone are mostly lab tests on cells.",
+  "Vitamin C and niacinamide in these formulas likely do much of the work.",
+  "It has a citrus scent; patch test if your skin is fragrance-sensitive.",
+]
+myth = "Green tangerine has 10x the vitamin C of lemons, so the serum is 10x stronger."
+fact = "That's a claim about the fruit. A serum's strength depends on its vitamin C form and amount."
+keywords = ["green tangerine"]
+examples = [
+  {brand = "goodal", product = "Green Tangerine Vita C Dark Spot Care Serum"},
+]
+hashtags = ["#greentangerine", "#vitamincserum", "#kbeauty"]
+sources = [
+  "https://www.whowhatwear.com/uk/goodal-green-tangerine-vitamin-c-serum-review",
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA261145065",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3703554",
+]
+
+[[ingredient]]
+id = "tea-tree-skin"
+name = "Tea tree"
+full_name = "Tea tree oil & leaf extract (skin)"
+nickname = "The blemish-care classic"
+area = "skin"
+heat = "korea"
+heat_note = "Bringgreen tea tree cream: Hwahae Awards 2026"
+hot_since = 2018
+hook = "Tea tree for skin: the blemish-care classic"
+what_it_is = "Tea tree oil comes from the leaves of an Australian tree. Korean calming creams and toners pair it with cica for oily, breakout-prone skin."
+origin = "Leaves of Melaleuca alternifolia, Australia"
+benefits = [
+  "Known for helping oily, blemish-prone skin look calmer",
+  "Supports a clearer-looking complexion over time",
+  "Pairs well with soothing cica in light creams",
+]
+best_for = ["Oily skin", "Breakout-prone skin"]
+when = "AM & PM"
+how_to_use = [
+  "Use a ready-made cream or toner, not the pure oil",
+  "Apply a thin layer after cleansing",
+  "Patch test first if your skin is sensitive",
+]
+pairs_with = ["Centella", "Niacinamide", "Panthenol"]
+avoid_with = ["Undiluted tea tree oil"]
+good_to_know = [
+  "In a 124-person trial, 5% tea tree gel was slower than benzoyl peroxide but gentler.",
+  "Pure oil can irritate or trigger allergies, so stick to diluted products.",
+  "Never swallow tea tree oil.",
+]
+myth = "Tea tree oil is natural and gentle, so you can dab it on pure."
+fact = "Undiluted oil often irritates and can cause allergies. Acne studies used about 5% in a gel."
+keywords = ["tea tree", "teatree"]
+examples = [
+  {brand = "Bringgreen", product = "Tea Tree Cica Soothing Cream"},
+]
+hashtags = ["#teatree", "#acneproneskin", "#kbeauty"]
+sources = [
+  "https://www.hwahae.co.kr/awards/home/2026",
+  "https://www.goodrx.com/health-topic/dermatology/tea-tree-oil-uses-for-skin",
+  "https://www.glowpick.com/products/165851/reviews?keywordId=8",
+]
+
+[[ingredient]]
+id = "deep-sea-water"
+name = "Deep sea water"
+full_name = "Deep sea water (Maris aqua)"
+nickname = "The Dokdo toner water"
+area = "skin"
+heat = "korea"
+heat_note = "1025 Dokdo Toner: Olive Young Awards 2026 pick"
+hot_since = 2020
+hook = "Deep sea water: what's in Korea's Dokdo toner?"
+what_it_is = "Mineral-rich seawater drawn from deep in the East Sea near Ulleungdo. Round Lab's Dokdo toner uses it for a light, hydrating first step after cleansing."
+origin = "Drawn about 5,000 ft deep near Ulleungdo (brand)"
+benefits = [
+  "Gives light hydration as a first step after cleansing",
+  "Carries minerals such as magnesium and calcium",
+  "Gentle enough for daily use on most skin",
+]
+best_for = ["Dehydrated skin", "Combination skin", "Daily toner step"]
+when = "AM & PM"
+how_to_use = [
+  "Apply after cleansing with hands or a cotton pad",
+  "Pat in a second layer if skin still feels tight",
+  "Follow with serum and moisturizer",
+]
+pairs_with = ["Panthenol", "Hyaluronic acid", "Ceramides"]
+avoid_with = []
+good_to_know = [
+  "Skin studies on deep sea water are mostly in mice, not people.",
+  "The brand says it's drawn about 5,000 ft deep, where it stays near 2°C.",
+  "Other ingredients, like panthenol, also shape how a toner feels.",
+]
+myth = "Mineral water in a toner feeds your skin the minerals it's missing."
+fact = "Evidence that the minerals soak in is thin. Its main job in a toner is light, comfortable hydration."
+keywords = ["dokdo", "deep sea"]
+examples = [
+  {brand = "ROUND LAB", product = "1025 Dokdo Toner"},
+]
+hashtags = ["#dokdotoner", "#hydratingtoner", "#kbeauty"]
+sources = [
+  "https://roundlab.com/pages/ulleungdo",
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA261144977",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3517761",
+]
+
+[[ingredient]]
+id = "soybean"
+name = "Soybean"
+full_name = "Soy extracts, peptides & ferments"
+nickname = "The K-beauty bean"
+area = "skin"
+heat = "both"
+heat_note = "DPPR Soycube serum: a Hwahae H2 2026 rising pick"
+hot_since = 2023
+hook = "Soybean skincare: why Korea loves a bean essence"
+what_it_is = "Soy gives skincare isoflavones, peptides and ferments. Korea's bean essences and soy-milk serums use it for smooth, glowy-looking skin, and they've gone viral abroad."
+origin = "Soybeans (Glycine max), often fermented"
+benefits = [
+  "Supports a smoother, softer-feeling skin surface",
+  "May help skin tone look more even",
+  "Helps skin hold on to moisture",
+]
+best_for = ["Dull-looking skin", "Rough texture", "Dry or normal skin"]
+when = "AM & PM"
+how_to_use = [
+  "Apply an essence or serum after cleansing",
+  "Pat in until absorbed, then layer moisturizer",
+  "Use sunscreen by day",
+]
+pairs_with = ["Niacinamide", "Ceramides", "Peptides"]
+avoid_with = []
+good_to_know = [
+  "A 2023 review of 17 topical soy studies found benefits, but few were placebo-controlled.",
+  "Many soy products also contain other actives, like niacinamide or AHAs.",
+  "Mixsoon's Bean Essence mixes fermented soybean with pomegranate and barley.",
+]
+myth = "A bean essence is basically soy milk for your face."
+fact = "Skincare uses purified or fermented soy extracts, and most bean essences mix in other ferments and acids."
+keywords = ["soybean", "soy", "bean essence"]
+examples = [
+  {brand = "mixsoon", product = "Bean Essence"},
+  {brand = "DPPR", product = "Soycube Exorepair Serum"},
+]
+hashtags = ["#beanessence", "#soyskincare", "#kbeauty"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299547/",
+  "https://www.hwahae.co.kr/awards/home/2026",
+  "https://www.dodoskin.com/products/dppr-soycube-exorepair-serum-50ml",
+  "https://www.thedailybeast.com/mixsoon-bean-essence-review",
+]
+
+[[ingredient]]
+id = "noni"
+name = "Noni"
+full_name = "Morinda citrifolia fruit extract"
+nickname = "The pungent island fruit"
+area = "skin"
+heat = "korea"
+heat_note = "celimax's noni ampoule lists 0.7% noni fruit"
+hot_since = 2019
+hook = "Noni skincare: what this island fruit can do"
+what_it_is = "Noni is a tropical fruit from the coffee family, known for its strong smell. Korean ampoules use small amounts of the extract alongside soothing, hydrating ingredients."
+origin = "Fruit of the Morinda citrifolia tree, Pacific islands"
+benefits = [
+  "Antioxidant plant compounds that may help protect skin",
+  "Supports a calm, comfortable-feeling complexion",
+  "Usually paired with hydrators in light ampoules",
+]
+best_for = ["Tired-looking skin", "Dry or normal skin"]
+when = "AM & PM"
+how_to_use = [
+  "Apply a few drops after toner",
+  "Pat in gently, then follow with moisturizer",
+  "Use sunscreen by day",
+]
+pairs_with = ["Panthenol", "Hyaluronic acid", "Adenosine"]
+avoid_with = []
+good_to_know = [
+  "A small human test (25 people) found a noni leaf gel reduced UVB redness.",
+  "Most other noni skin research is in cells or mice; human trials are scarce.",
+  "Products often hold under 1% noni; the rest of the formula matters too.",
+]
+myth = "Noni juice is a skin superfood, so noni skincare must work wonders."
+fact = "Drinking or applying noni isn't backed by strong human studies. Skin research is still early."
+keywords = ["noni"]
+examples = [
+  {brand = "celimax", product = "The Real Noni Energy Ampoule"},
+]
+hashtags = ["#noni", "#ampoule", "#kbeauty"]
+sources = [
+  "https://pubmed.ncbi.nlm.nih.gov/19283442/",
+  "https://www.mdedge.com/edermatologynews/article/208110/cosmeceutical-critique/morinda-citrifolia-noni-tree-many-names-even/page/0/1",
+  "https://www.dodoskin.com/en-il/products/celimax-the-real-noni-energy-ampoule-80ml-50ml",
+]
+
+[[ingredient]]
+id = "oat"
+name = "Oat"
+full_name = "Avena sativa (oat, colloidal oatmeal)"
+nickname = "The itch-soothing grain"
+area = "skin"
+heat = "global"
+heat_note = "Colloidal oatmeal: a US FDA skin protectant"
+hot_since = 2021
+hook = "Oat skincare: the grain for dry, itchy skin"
+what_it_is = "Finely ground oats (colloidal oatmeal) and oat extracts have long been used for dry, itchy skin. Korean gel creams now use oat to calm and hydrate."
+origin = "Oats (Avena sativa), finely milled or extracted"
+benefits = [
+  "Known for soothing dry, itchy-feeling skin",
+  "Helps skin hold on to moisture",
+  "Supports a comfortable skin barrier",
+]
+best_for = ["Dry or itchy skin", "Sensitive skin", "Winter routines"]
+when = "AM & PM"
+how_to_use = [
+  "Apply an oat cream after serums",
+  "Use morning and night, a bit more on dry areas",
+  "Layer sunscreen on top in the daytime",
+]
+pairs_with = ["Ceramides", "Panthenol", "Squalane"]
+avoid_with = []
+good_to_know = [
+  "In the US, colloidal oatmeal is regulated as a skin protectant for itch relief.",
+  "Oat extract in K-beauty creams is not the same as colloidal oatmeal.",
+  "People with an oat allergy can react; patch test first.",
+]
+myth = "Oat skincare is only for babies or eczema."
+fact = "Oat suits any dry, easily irritated skin. It's a gentle moisturizing and soothing ingredient."
+keywords = ["oat"]
+examples = [
+  {brand = "Purito Seoul", product = "Oat-in Calming Gel Cream"},
+]
+hashtags = ["#oatskincare", "#sensitiveskin", "#kbeauty"]
+sources = [
+  "https://pubmed.ncbi.nlm.nih.gov/17373175/",
+  "https://global.oliveyoung.com/product/detail?prdtNo=GA250228767",
+  "https://incidecoder.com/products/purito-oat-in-calming-gel-cream-3",
+]
+
+[[ingredient]]
+id = "argireline"
+name = "Argireline"
+full_name = "Acetyl hexapeptide-8"
+nickname = "'Topical Botox' peptide"
+area = "skin"
+heat = "global"
+heat_note = "Pitched as a 'neurotoxin-like' peptide (MDedge)"
+hot_since = 2020
+hook = "Argireline: is 'Botox in a bottle' real?"
+what_it_is = "Argireline is a lab-made peptide designed to soften expression lines by interfering with the nerve signals that tense muscles. Serums sell it as a needle-free option."
+origin = "Lab-made peptide (acetyl hexapeptide-8)"
+benefits = [
+  "May help expression lines look a little softer",
+  "Supports smoother-looking skin alongside hydration",
+  "Gentle enough for most skin types",
+]
+best_for = ["Forehead & crow's-feet lines", "Peptide fans"]
+when = "AM & PM"
+how_to_use = [
+  "Apply to lined areas after cleansing",
+  "Follow with moisturizer",
+  "Use sunscreen by day",
+]
+pairs_with = ["Hyaluronic acid", "Peptides", "Niacinamide"]
+avoid_with = []
+good_to_know = [
+  "A 2023 split-face trial (19 women, 4 weeks) found no significant wrinkle change.",
+  "In lab tests, under 1% of a 10% solution got through the skin.",
+  "Doctors' reviews say it's no substitute for botulinum toxin.",
+]
+myth = "Argireline works just like Botox."
+fact = "No rigorous trials show it relaxes lines like toxin. Small studies saw modest, maybe hydration-based changes."
+keywords = ["argireline"]
+examples = [
+  {brand = "The Ordinary", product = "Argireline Solution 10%"},
+]
+hashtags = ["#argireline", "#peptides", "#skincarefacts"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10665711/",
+  "https://www.mdedge.com/dermatology/article/256393/aesthetic-dermatology/meet-argireline-neurotoxinlike-cosmeceutical/page/0/1",
+  "https://incidecoder.com/products/the-ordinary-argireline-solution-10",
+]
+
+[[ingredient]]
+id = "vitamin-e"
+name = "Vitamin E"
+full_name = "Tocopherol (vitamin E)"
+nickname = "The antioxidant sidekick"
+area = "skin"
+heat = "both"
+heat_note = "Kolmar's vitamin E 'TOT' named new tech (2026)"
+hot_since = 2026
+hook = "Vitamin E: the antioxidant that teams up with C"
+what_it_is = "Vitamin E (tocopherol) is an oil-soluble antioxidant that skin also makes use of naturally. It's in many creams and often paired with vitamin C in serums."
+origin = "Plant oils like sunflower and wheat germ, or lab-made"
+benefits = [
+  "Antioxidant that may help protect skin from daily stress",
+  "Helps soften and moisturize dry skin",
+  "May help vitamin C serums work better when paired",
+]
+best_for = ["Dry skin", "Vitamin C users"]
+when = "AM & PM"
+how_to_use = [
+  "Look for it in creams or vitamin C + E serums",
+  "Apply after toner, before moisturizer",
+  "Use sunscreen by day",
+]
+pairs_with = ["Vitamin C", "Ferulic acid", "Squalane"]
+avoid_with = []
+good_to_know = [
+  "A review notes most anti-aging creams contain 0.5-1% vitamin E.",
+  "A C + E + ferulic serum is reported to double photoprotection in lab testing.",
+  "It can rarely cause contact dermatitis, so patch test.",
+]
+myth = "Vitamin E oil fades scars."
+fact = "Studies on vitamin E for scars have been disappointing. It works better as an antioxidant and softener."
+keywords = ["vitamin e", "tocopherol"]
+examples = [
+  {brand = "The Body Shop", product = "Vitamin E Moisture Cream"},
+]
+hashtags = ["#vitamine", "#antioxidants", "#skincareingredients"]
+sources = [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976416",
+  "https://www.fnnews.com/news/202611050930191789",
+  "https://incidecoder.com/products/the-body-shop-vitamin-e-moisture-cream",
+]
+
+[[ingredient]]
 id = "resveratrol"
 name = "Resveratrol"
 full_name = "Resveratrol (plant polyphenol)"
